@@ -88,14 +88,7 @@
 
 {% if city.slug == 'los-angeles' and la_deepdive %}
 <!-- LA FINANCING DEEP DIVE, loan-type-specific expert content -->
-<section class="content-section">
-<div class="section-inner">
-  <h2 class="section-title reveal">{{ la_deepdive.heading }}</h2>
-  {% for p in la_deepdive.paragraphs %}
-  <p class="reveal">{{ p }}</p>
-  {% endfor %}
-</div>
-</section>
+{% include "_la_deepdive.html" %}
 {% endif %}
 {% if city.slug == 'los-angeles' %}
 <!-- LA DEEP DIVE, submarket-level content -->
