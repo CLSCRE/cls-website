@@ -398,7 +398,7 @@
       "loan_amount": "$5M to $100MM+",
       "term": "35 to 40 Years",
       "rates": "{rt:hud}",
-      "ltv": "Up to 85% LTV (90% for affordable)",
+      "ltv": "Up to 85% LTV",
       "amortization": "Fully Amortizing",
       "recourse": "Non-Recourse"
     },

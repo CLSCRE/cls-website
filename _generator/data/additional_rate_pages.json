@@ -266,11 +266,11 @@
     "rate_range": "5.75% to 7.00% depending on program",
     "rate_type": "Fixed rate for the full loan term, set at rate lock with FHA-approved lender",
     "term": "35 years (HUD 223f), 40 years plus construction period (HUD 221d4)",
-    "typical_ltv": "80% to 87% LTV or LTC depending on program and property type",
+    "typical_ltv": "80% to 85% LTV or LTC depending on program and property type",
     "amortization": "Fully amortizing fixed-rate for the entire loan term, no balloon payment",
     "hub_url": "hud-fha-loans.html",
     "hub_name": "HUD / FHA Loans",
-    "intro": "HUD and FHA multifamily loan rates in October 2026 range from 5.75% to 6.75% for stabilized acquisition and refinance under HUD 223(f) and from 6.00% to 7.00% for ground-up construction under HUD 221(d)(4), making these programs among the lowest fixed rates available in commercial real estate. The rate advantage comes bundled with full non-recourse liability, maximum leverage up to 87% LTV on affordable properties, and 35 to 40-year fully amortizing terms with no balloon risk. The tradeoff is a closing timeline of 6 to 12 months and an ongoing Mortgage Insurance Premium that adds 25 to 65 basis points annually to the effective cost of capital.",
+    "intro": "HUD and FHA multifamily loan rates in October 2026 range from 5.75% to 6.75% for stabilized acquisition and refinance under HUD 223(f) and from 6.00% to 7.00% for ground-up construction under HUD 221(d)(4), making these programs among the lowest fixed rates available in commercial real estate. The rate advantage comes bundled with full non-recourse liability, maximum leverage up to 85% LTV, and 35 to 40-year fully amortizing terms with no balloon risk. The tradeoff is a closing timeline of 6 to 12 months and an ongoing Mortgage Insurance Premium that adds 25 to 65 basis points annually to the effective cost of capital.",
     "rate_table": [
       {
         "tier": "HUD 223(f) Stabilized Multifamily Refinance or Acquisition",
@@ -308,7 +308,7 @@
       ],
       [
         "Leverage and Debt Service Coverage",
-        "HUD sets maximum LTV at 85% for market-rate properties and 87% for affordable designations, but lenders will shade rates slightly higher when borrowers push to the ceiling on leverage. A loan at 70% LTV on a well-occupied property with a 1.35 or higher DSCR will clear processing faster and may attract a tighter lender spread than a loan underwritten to the 85% LTV limit."
+        "HUD sets maximum leverage at up to 85%, but lenders will shade rates slightly higher when borrowers push to the ceiling on leverage. A loan at 70% LTV on a well-occupied property with a 1.35 or higher DSCR will clear processing faster and may attract a tighter lender spread than a loan underwritten to the 85% LTV limit."
       ],
       [
         "Affordability and Green Designations",
