@@ -191,12 +191,14 @@ PREF_PAIRS = [
 def pref_hub(t):
     for old, new in PREF_PAIRS:
         t = rep(t, old, new)
+    t = rep(t, "1 - 5 Years", "1 to 5 Years")  # refresh 11/28: no spaced hyphen as a dash
     t = add_hub_block(t, "preferred-equity")
     return add_hub_faq(t)
 
 
 def mezz_hub(t):
     t = rep(t, "8% - 14%", "8% to 14%")
+    t = rep(t, "1 - 5 Years", "1 to 5 Years")  # refresh 11/28
     t = rep(t, '"minValue":2000000,"value":"$10M+"', '"minValue":10000000,"value":"$10M+"')
     t = add_hub_block(t, "mezzanine")
     return add_hub_faq(t)
@@ -214,11 +216,13 @@ def loan_types_json(t):
         s = rep(s, "senior lenders cap at 55 to 65 percent LTV and sponsors want", "the senior loan leaves an equity gap and sponsors want")
         s = rep(s, "requiring 80 to 90 percent capitalization", "requiring up to 85 percent capitalization")
         s = rep(s, '"min_amount_usd": 2000000', '"min_amount_usd": 10000000')
+        s = rep(s, '"term": "1 - 5 Years"', '"term": "1 to 5 Years"')
         return s
     t = scoped(t, '"slug": "preferred-equity"', '"apply_query": "program=preferred-equity"', pref)
 
     def mezz(s):
-        return rep(s, '"rates": "8% - 14%"', '"rates": "8% to 14%"')
+        s = rep(s, '"rates": "8% - 14%"', '"rates": "8% to 14%"')
+        return rep(s, '"term": "1 - 5 Years"', '"term": "1 to 5 Years"')
     return scoped(t, '"slug": "mezzanine"', '"apply_query"', mezz)
 
 
@@ -371,6 +375,11 @@ CMP3 = {
              "From a $10M minimum, pushes total capitalization up to 85 percent of cost stacked on a senior"),
             ("Total proceeds need to reach 85 to 90 percent of cost, beyond senior leverage",
              "Total proceeds need to reach up to 85 percent of cost, beyond senior leverage, with a layer of $10M or more"),
+            # refresh 11/28: bridge figures follow the bridge hub (up to 75% LTV, 7.75% to 11.75%, floating over SOFR)
+            ("sized to roughly 70 to 80 percent of value", "sized up to 75 percent of value"),
+            ("Roughly 7 to 10.5 percent, SOFR + 350 to 700 bps", "Roughly 7.75 to 11.75 percent today, usually floating over SOFR"),
+            ("70 to 80 percent of value as a single instrument", "Up to 75 percent of value as a single instrument"),
+            ("within the 70 to 80 percent range a senior bridge can reach", "within the 75 percent ceiling a senior bridge can reach"),
         ],
         "regex": [],
         "html_only": [(FOOT_OLD_JUNE,
@@ -395,6 +404,11 @@ CMP3 = {
             ("which coupon is 50 basis points tighter", "which coupon looks tighter"),
             ("As of May 2026, mezzanine debt is pricing in the 11 to 15 percent all-in range depending on leverage, asset type, market, and deal complexity. Bridge junior debt and B-notes are pricing slightly tighter, in the 10 to 14 percent range, because the direct real-property collateral carries less structural risk premium for capital providers.",
              "On the deals CLS CRE arranges, mezzanine debt has generally priced at 8 to 14 percent all-in, depending on leverage, asset type, market, and deal complexity. Bridge junior debt and B-notes are priced deal by deal, and the direct real-property collateral can carry less structural risk premium for some capital providers."),
+            # refresh 11/28: drop term ranges Trevor has not confirmed; bridge term follows the bridge hub (6 to 36 months)
+            ("Matches senior term; 1 to 3 years on bridge, 5 to 10 on perm mezz",
+             "Matches the senior term; bridge terms run 6 to 36 months"),
+            ("Matches senior bridge term; typically 1 to 3 years with extension options",
+             "Matches the senior bridge term (6 to 36 months), with extension options"),
             ("a higher implied cost of capital in the 12 to 16 percent range",
              "a cost of capital above senior debt, in the 8 to 14 percent range on the deals we arrange"),
         ],

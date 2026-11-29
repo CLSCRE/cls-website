@@ -279,7 +279,7 @@
     "description_extended": "Mezzanine debt is secured by a pledge of ownership interest in the borrowing entity rather than a mortgage lien on the property, while preferred equity involves an actual equity investment with a preferred return. Both serve a similar function, increasing leverage and reducing sponsor equity requirements. These structures are commonly used for value-add acquisitions, development projects, and recapitalizations where senior lenders cap at 65-75% LTV.",
     "key_features": {
       "loan_amount": "$10M+",
-      "term": "1 - 5 Years",
+      "term": "1 to 5 Years",
       "rates": "8% to 14%",
       "position": "Behind Senior Debt",
       "structure": "Interest-Only or Accruing",
@@ -1656,7 +1656,7 @@
     "min_loan_display": "$2MM",
     "key_features": {
       "loan_amount": "$10M+",
-      "term": "1 - 5 Years",
+      "term": "1 to 5 Years",
       "rates": "8% to 14% Preferred Return",
       "position": "Subordinate to Senior Debt, Senior to Common Equity",
       "structure": "Current Pay or Accruing",

@@ -6184,8 +6184,8 @@
       },
       {
         "feature": "Term",
-        "side_a": "Matches senior term; 1 to 3 years on bridge, 5 to 10 on perm mezz",
-        "side_b": "Matches senior bridge term; typically 1 to 3 years with extension options"
+        "side_a": "Matches the senior term; bridge terms run 6 to 36 months",
+        "side_b": "Matches the senior bridge term (6 to 36 months), with extension options"
       },
       {
         "feature": "Amortization",
@@ -9260,7 +9260,7 @@
       "title": "Bridge Loan vs Preferred Equity for Commercial Real Estate | Commercial Lending Solutions",
       "meta_description": "When a higher-leverage senior bridge solves the capital need versus when preferred equity fills the gap above an existing senior loan. Position, cost, control, and remedies."
     },
-    "lead": "Bridge loans and preferred equity solve different parts of the same problem: getting enough capital onto a transitional deal. A bridge loan is senior debt sized to roughly 70 to 80 percent of value. Preferred equity sits above a senior loan in the stack and pushes total leverage higher without refinancing the senior. They are sometimes alternatives and sometimes layered together, so the real question is where the capital needs to sit and what it needs to cost.",
+    "lead": "Bridge loans and preferred equity solve different parts of the same problem: getting enough capital onto a transitional deal. A bridge loan is senior debt sized up to 75 percent of value. Preferred equity sits above a senior loan in the stack and pushes total leverage higher without refinancing the senior. They are sometimes alternatives and sometimes layered together, so the real question is where the capital needs to sit and what it needs to cost.",
     "table": [
       {
         "feature": "Position in stack",
@@ -9269,12 +9269,12 @@
       },
       {
         "feature": "Typical cost (2026)",
-        "side_a": "Roughly 7 to 10.5 percent, SOFR + 350 to 700 bps",
+        "side_a": "Roughly 7.75 to 11.75 percent today, usually floating over SOFR",
         "side_b": "8 to 14 percent on deals we arrange, current pay or accruing"
       },
       {
         "feature": "Leverage reach",
-        "side_a": "70 to 80 percent of value as a single instrument",
+        "side_a": "Up to 75 percent of value as a single instrument",
         "side_b": "From a $10M minimum, pushes total capitalization up to 85 percent of cost stacked on a senior"
       },
       {
@@ -9300,7 +9300,7 @@
     ],
     "when_a_intro": "A bridge loan wins when the total capital need fits within senior leverage and the sponsor wants a single, simpler instrument carrying the deal.",
     "when_a_bullets": [
-      "Total leverage required is within the 70 to 80 percent range a senior bridge can reach",
+      "Total leverage required is within the 75 percent ceiling a senior bridge can reach",
       "There is no senior loan in place, so a new senior bridge is the cleanest solution",
       "The sponsor prefers one lender and one set of loan documents over a layered stack",
       "Renovation and interest reserve can be sized inside the senior bridge facility",
