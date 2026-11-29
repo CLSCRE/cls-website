@@ -6145,7 +6145,7 @@
       "title": "Mezzanine Debt vs Bridge Junior Debt / B-Notes | Commercial Lending Solutions",
       "meta_description": "Side-by-side comparison of mezzanine debt and bridge junior debt (B-notes) for CRE. Structure, pricing, intercreditor mechanics, and when each subordinate capital path wins."
     },
-    "lead": "When a senior lender caps proceeds at 60 to 65 percent LTV but a sponsor needs 75 to 80 percent of total cost, two subordinate-capital paths exist: mezzanine debt and bridge junior debt, also called B-notes or B-pieces. Both sit behind the senior and both fund the gap between senior LTV and total capitalization. The structural mechanics, however, are fundamentally different. Mezzanine debt is secured by a pledge of the borrower's equity interests in the property-owning entity, not by a direct mortgage lien. Bridge junior debt is a recorded second mortgage on the real estate itself. That distinction drives everything downstream: foreclosure remedy, intercreditor requirements, lender appetite, and deal timeline. Understanding which path fits your deal, your senior lender's preferences, and your exit horizon is the difference between a clean close and a costly restructuring.",
+    "lead": "When a senior lender caps proceeds below what a sponsor needs to fund the total cost, two subordinate-capital paths exist: mezzanine debt and bridge junior debt, also called B-notes or B-pieces. Both sit behind the senior and both fund the gap between senior LTV and total capitalization. The structural mechanics, however, are fundamentally different. Mezzanine debt is secured by a pledge of the borrower's equity interests in the property-owning entity, not by a direct mortgage lien. Bridge junior debt is a recorded second mortgage on the real estate itself. That distinction drives everything downstream: foreclosure remedy, intercreditor requirements, lender appetite, and deal timeline. Understanding which path fits your deal, your senior lender's preferences, and your exit horizon is the difference between a clean close and a costly restructuring.",
     "table": [
       {
         "feature": "Pricing on deals we arrange",
@@ -6160,12 +6160,12 @@
       {
         "feature": "Loan-to-value range",
         "side_a": "Sits above the senior loan; combined leverage up to 85 percent of cost",
-        "side_b": "B-note tranche typically covers 60 to 80 percent LTV band"
+        "side_b": "B-note tranche sits behind the senior loan; leverage depends on the senior loan and the deal"
       },
       {
         "feature": "Typical loan size",
         "side_a": "From a $10M minimum",
-        "side_b": "$2M to $100M+ B-note tranche (whole-loan splits common)"
+        "side_b": "Sized with the senior loan (whole-loan splits common)"
       },
       {
         "feature": "Default remedy and timeline",
@@ -6232,7 +6232,7 @@
       "Pricing between the two structures can differ, and the remedy differential is one reason. Mezzanine lenders accept a UCC foreclosure path that is faster in theory but can be contested if the borrower challenges the pledge. Bridge junior lenders accept a slower second-mortgage foreclosure path, and some price that more tightly because the direct real-property collateral is more familiar to capital markets investors and easier to model in a workout scenario. On the deals we arrange, mezzanine has generally priced at 8 to 14 percent, and B-note pricing is set deal by deal. Where both structures are available, the pricing difference may matter less than the operational simplicity of a same-lender whole-loan split.",
       "Preferred equity is the third path, and sponsors should understand where it sits relative to mezz and B-notes before ruling it out. Preferred equity is not debt at all; it is an equity investment in the property-owning entity that carries a preferred return (8 to 14 percent on the deals we arrange) and a promoted interest or redemption right. It does not require a mortgage lien or a UCC pledge and does not trigger intercreditor requirements in the same way. However, preferred equity investors have fewer legal protections than secured lenders in a default scenario, and their remedy path (forcing a sale or buyout of their interest) is governed by the operating agreement rather than by foreclosure law. Preferred equity is most common when both mezz and B-note structures are blocked by the senior lender's restrictions, or when the sponsor wants to avoid the debt-service load of a high-coupon subordinate loan on an asset with thin current cash flow."
     ],
-    "real_deal_example": "On a 210-unit value-add multifamily acquisition in a major West Coast market, the sponsor needed a 78 percent loan-to-cost capital stack. A regional debt fund provided a senior bridge loan at 65 percent LTC. The gap was filled with a B-note originated by the same debt fund and structured as a whole-loan split, with the senior A-note at 65 percent LTC priced at SOFR plus 275 and the B-note covering the 65 to 78 percent band priced at a fixed 12.5 percent. Because the same lender held both tranches, there was no intercreditor negotiation, and the transaction closed in 31 days. The sponsor initially explored a separate mezz provider but the whole-loan B-note path saved an estimated three to four weeks and roughly 50 basis points in all-in cost, because the single-lender structure eliminated the mezz provider's intercreditor risk premium.",
+    "real_deal_example": "On a 210-unit value-add multifamily acquisition in a major West Coast market, the sponsor needed a higher loan-to-cost capital stack. A regional debt fund provided a senior bridge loan at 65 percent LTC. The gap was filled with a B-note originated by the same debt fund and structured as a whole-loan split, with the senior A-note and the B-note priced separately by the same lender. Because the same lender held both tranches, there was no intercreditor negotiation, and the transaction closed in 31 days. The sponsor initially explored a separate mezz provider but the whole-loan B-note path saved an estimated three to four weeks and some all-in cost, because the single-lender structure eliminated the mezz provider's intercreditor risk premium.",
     "expert_quote": "Most sponsors see mezz and B-notes as interchangeable gap-fillers. They are not. The collateral, the remedy, and the intercreditor mechanics are different products entirely. The right answer is usually determined by what your senior lender will allow, not by which coupon looks tighter on a term sheet.",
     "faqs": [
       {
@@ -6257,7 +6257,7 @@
       },
       {
         "q": "What is a whole-loan structure and how does it relate to B-notes?",
-        "a": "A whole-loan structure is when a single lender originates the full loan at 75 to 80 percent LTV and then bifurcates it internally into a senior A-note and a subordinate B-note, retaining or selling each piece separately. Because the same entity originates both tranches, there is no third-party intercreditor negotiation, which simplifies the process and often accelerates close by three to four weeks compared to a separate mezz provider requiring its own intercreditor."
+        "a": "A whole-loan structure is when a single lender originates the full loan and then bifurcates it internally into a senior A-note and a subordinate B-note, retaining or selling each piece separately. Because the same entity originates both tranches, there is no third-party intercreditor negotiation, which simplifies the process and often accelerates close by three to four weeks compared to a separate mezz provider requiring its own intercreditor."
       },
       {
         "q": "When should a sponsor consider preferred equity instead of mezzanine or a B-note?",
