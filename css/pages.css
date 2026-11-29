@@ -202,7 +202,7 @@ main>.blog-article:first-child{padding-top:200px}
 @media(max-width:1024px){
 .feature-grid{grid-template-columns:repeat(2,1fr)}
 .list-grid{grid-template-columns:1fr}
-.article-layout{grid-template-columns:1fr}
+.article-layout{grid-template-columns:minmax(0,1fr)}
 .article-sidebar{position:static;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
 .calc-layout{grid-template-columns:1fr}
 }
