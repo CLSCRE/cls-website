@@ -79,7 +79,7 @@
       },
       {
         "q": "How fast can a bridge loan close?",
-        "a": "Bridge loans can close in as little as 2-4 weeks, compared to 45-90 days for permanent financing. This speed makes bridge loans ideal for competitive acquisition situations, auction purchases, and other time-sensitive transactions."
+        "a": "Bridge loans can close in 10 to 21 days, compared to 45-90 days for permanent financing. This speed makes bridge loans ideal for competitive acquisition situations, auction purchases, and other time-sensitive transactions."
       },
       {
         "q": "What are typical bridge loan rates?",
@@ -103,7 +103,7 @@
       },
       {
         "q": "What is the difference between a bridge loan and a construction loan?",
-        "a": "A bridge loan finances an existing property in transition such as vacant, being repositioned, or being stabilized before qualifying for permanent debt. A construction loan funds the actual construction of a new building or major renovation from the ground up. Bridge loans can close in 2 to 4 weeks and require an existing structure as collateral. Construction loans take 45 to 90 days to close and fund in progressive draws as construction milestones are completed."
+        "a": "A bridge loan finances an existing property in transition such as vacant, being repositioned, or being stabilized before qualifying for permanent debt. A construction loan funds the actual construction of a new building or major renovation from the ground up. Bridge loans can close in 10 to 21 days and require an existing structure as collateral. Construction loans take 45 to 90 days to close and fund in progressive draws as construction milestones are completed."
       }
     ],
     "sba-loans": [
@@ -1267,7 +1267,7 @@
       },
       {
         "q": "How long does it take to close a commercial loan in {city}?",
-        "a": "Commercial loan closings in {city} typically take 45-90 days for permanent financing and 2-4 weeks for bridge loans. Timelines depend on the lender type, property complexity, and local requirements such as environmental reviews and appraisal turnaround times."
+        "a": "Commercial loan closings in {city} typically take 45-90 days for permanent financing and 10 to 21 days for bridge loans. Timelines depend on the lender type, property complexity, and local requirements such as environmental reviews and appraisal turnaround times."
       },
       {
         "q": "Do I need a local lender for {city} commercial real estate?",

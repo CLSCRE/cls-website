@@ -26,12 +26,24 @@ import json
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+try:
+    import range_style as _range_style
+except ImportError:  # imported from outside _generator
+    import sys as _sys
+    _sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import range_style as _range_style
+
+ROOT =Path(__file__).resolve().parent.parent
 SIDECAR = Path(__file__).resolve().parent / "data" / "sitemap_lastmod.json"
 BASE = "https://clscre.com"
 
 _MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 _DROP_BLOCKS = [
+    # Related Articles cards on blog posts (related_posts.py) are cross-links, not the post's
+    # content, and generate.py rewrites them AFTER this hash is taken. Counting them moved
+    # ~206 posts to 2026-11-26 the day the block shipped (2026-11-29 generator sweep). The
+    # old form ended at the Explore by Market marker instead of a closing comment.
+    re.compile(r"<!-- RELATED ARTICLES -->.*?(?:<!-- /RELATED ARTICLES -->|(?=<!-- EXPLORE BY MARKET -->))", re.S),
     re.compile(r"<!--.*?-->", re.S),
     re.compile(r"<script\b.*?</script>", re.S | re.I),
     re.compile(r"<style\b.*?</style>", re.S | re.I),
@@ -55,7 +67,10 @@ def normalize(html):
     for rx in _DATES:
         html = rx.sub("", html)
     html = _TAGS.sub(" ", html)  # keep text only: markup churn is not a content change
-    return _WS.sub(" ", html).strip()
+    html = _WS.sub(" ", html).strip()
+    # "7.75% - 11.75%" and "7.75% to 11.75%" are the same content (range_style.py runs
+    # after this hash is taken), so a separator rewrite never moves a page's date.
+    return _range_style.to_ranges_plain(html)[0]
 
 
 def content_hash(html):

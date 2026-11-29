@@ -216,7 +216,7 @@ LOAN_TYPES_MAP = [
 
 # Close-time phrasing per loan_key (used in blog-article FAQ builder)
 CLOSE_TIME_PHRASES = {
-    "bridge": "Bridge loans can close in as little as 2-4 weeks",
+    "bridge": "Bridge loans can close in as little as 10 to 21 days",
     "permanent": "Permanent loans typically close in 60-90 days",
     "construction": "Construction loans typically close in 45-90 days",
     "sba": "SBA loans typically close in 60-120 days",

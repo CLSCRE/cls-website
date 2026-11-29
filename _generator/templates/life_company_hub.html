@@ -45,7 +45,7 @@
     <div class="pf-deal-grid">
       {% for txn in transactions[:4] %}
       <a class="pf-deal" href="{{ depth }}blog/case-studies.html">
-        <img src="{{ depth }}{{ txn.image }}" alt="{{ txn.property_type }} - {{ txn.city }}, {{ txn.state }}" loading="lazy" width="600" height="400">
+        <img src="{{ depth }}{{ txn.image }}" alt="{{ txn.property_type }} in {{ txn.city }}, {{ txn.state }}" loading="lazy" width="600" height="400">
         <div class="pf-deal-copy"><div class="pf-deal-type">Life Company financing</div><h3>{{ txn.property_type }}</h3><div class="pf-deal-amount">{{ txn.amount }}</div><div class="pf-deal-place">{{ txn.city }}, {{ txn.state }}</div><p class="pf-deal-desc">{{ txn.summary }}</p></div>
       </a>
       {% endfor %}

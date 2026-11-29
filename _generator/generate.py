@@ -2813,6 +2813,24 @@ Sitemap: {BASE_URL}/sitemap-index.xml
     _df, _dd = _scrub_dashes(WEBSITE_DIR)
     print(f"  [dash-scrub] {_df} files cleaned, {_dd} dashes removed")
 
+    # ── 14b. Numeric ranges read "X to Y" (2026-11-29 generator sweep) ──
+    # "7.75% - 11.75%" -> "7.75% to 11.75%". Only rising ranges change, so
+    # worked-example subtraction stays; CSS and JS are skipped. Sources are
+    # already converted; this keeps hand pages and any new string honest.
+    # lastmod_sidecar.normalize() treats both forms as equal, so this pass
+    # never moves a page date. See range_style.py.
+    from range_style import scrub_tree as _scrub_ranges
+    _rf, _rr = _scrub_ranges(WEBSITE_DIR)
+    print(f"  [range-style] {_rf} files, {_rr} ranges rewritten")
+
+    # ── 14c. Dating notices on the desk-set rate pages, from data ─────
+    # data/rate_page_notices.json. See apply_rate_page_notices.py.
+    try:
+        from apply_rate_page_notices import run as _rate_notices
+        print(f"  [rate-notices] {_rate_notices(WEBSITE_DIR)}")
+    except Exception as _rn_err:  # never fail a regen over a notice
+        print(f"  [WARN] rate page notices skipped: {_rn_err}")
+
     # ── 15. Entity and schema consistency (self-healing) ──────────────
     # One @id for the firm and the founder, one address, one sameAs list,
     # one founder job title, FAQPage built from visible FAQ blocks, one H1.
