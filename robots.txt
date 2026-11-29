@@ -2,4 +2,7 @@ User-agent: *
 Content-Signal: ai-train=no, search=yes, ai-input=yes
 Allow: /
 
+User-agent: meta-externalagent
+Disallow: /
+
 Sitemap: https://clscre.com/sitemap-index.xml
