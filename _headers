@@ -45,6 +45,7 @@
 # majority of requests are HTML across ~7,300 sitemap pages.
 /*.html
   Cache-Control: public, max-age=0, s-maxage=1800, stale-while-revalidate=600
+  Content-Signal: ai-train=no, search=yes, ai-input=yes
 
 /*.xml
   Cache-Control: public, max-age=300, s-maxage=1800
