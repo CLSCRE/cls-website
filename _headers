@@ -58,3 +58,14 @@
 
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
+
+# Markdown twins of indexable pages, built by _generator/generate_markdown_twins.py (added 2026-11-29).
+# Same AI usage preferences robots.txt declares (Content-Signal and Content-Usage). noindex keeps the copies
+# out of Google's index; the HTML page stays the canonical one. The Link rel="alternate" header on the HTML
+# pages is a Cloudflare response header rule (see docs/automation/cloudflare_ops_2026-11-26.md in the SEO repo).
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+  Content-Signal: ai-train=no, search=yes, ai-input=yes
+  Content-Usage: search=y, ai-use=y, train-ai=n
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=0, s-maxage=1800, stale-while-revalidate=600
