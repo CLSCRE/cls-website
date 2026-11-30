@@ -764,7 +764,7 @@
       "loan_amount": "$5M to $50M+",
       "term": "12 to 24 Months",
       "rates": "9.00% to 13.50%",
-      "ltv": "Up to 85% of Cost / 75% of ARV",
+      "ltv": "Up to 75% of Cost / 75% of ARV",
       "structure": "Interest-Only with Construction Draws",
       "recourse": "Non-Recourse Available"
     },
@@ -882,7 +882,7 @@
       "loan_amount": "$2M to $50M+",
       "term": "6 to 24 Months",
       "rates": "7.50% to 12.00%",
-      "ltv": "Up to 80% of Purchase Price",
+      "ltv": "Up to 75% of Purchase Price",
       "structure": "Interest-Only, Non-Recourse Available",
       "close_time": "10 to 21 Days Typical"
     },
@@ -921,7 +921,7 @@
       "loan_amount": "$2M to $50M+",
       "term": "12 to 36 Months",
       "rates": "7.75% to 12.50%",
-      "ltc": "Up to 85% LTC (Purchase + CapEx)",
+      "ltc": "Up to 75% LTC (Purchase + CapEx)",
       "future_funding": "Committed CapEx Facility at Closing",
       "recourse": "Non-Recourse Available for Institutional Deals"
     },
@@ -1001,7 +1001,7 @@
       "loan_amount": "$2M to $75M+",
       "term": "12 to 36 Months",
       "rates": "7.00% to 11.50%",
-      "ltv": "Up to 80% of Cost",
+      "ltv": "Up to 75% of Cost",
       "structure": "Interest-Only, Non-Recourse Available",
       "close_time": "14 to 28 Days Typical"
     },

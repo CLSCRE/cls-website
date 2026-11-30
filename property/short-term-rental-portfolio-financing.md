@@ -55,10 +55,10 @@ STR financing has emerged through specialty STR debt funds, DSCR loan programs (
 | Specialty STR debt fund | 7.50 to 9.50% | 65 to 75 percent | Mid-market STR portfolios 50 to 500 units |
 | DSCR loan (single property) | 7.85 to 9.50% | 75 to 80 percent | Individual STR or small bundle |
 | Bank balance sheet | 7.50 to 9.00% | 60 to 70 percent | Smaller STR portfolios with depository |
-| Bridge debt fund (STR aggregation) | 9.50 to 12.00% | 70 to 80% LTC | STR portfolio aggregation strategies |
+| Bridge debt fund (STR aggregation) | 9.50 to 12.00% | 65 to 75% LTC | STR portfolio aggregation strategies |
 | Hard money / private capital | 10.00 to 14.00% | 60 to 70 percent | Fast-close acquisitions |
 
-Pricing is indicative and reflects active CLS CRE quote pipeline as of April 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
+Pricing is indicative and reflects active CLS CRE quote pipeline as of November 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
 
 Deal Profile
 

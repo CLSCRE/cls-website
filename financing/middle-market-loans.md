@@ -88,7 +88,7 @@ Bank pricing typically runs higher than life companies or CMBS, generally 6.00%-
 
 ### Debt Funds & Private Credit: Bridge and Transitional Capital
 
-For middle-market deals with transitional business plans, value-add multifamily, lease-up industrial, hotel repositioning, retail remerchandising, debt funds are the primary capital source. These private credit platforms raise institutional capital (pension funds, endowments, insurance companies, family offices) and deploy it into short-term commercial real estate loans at higher yields than permanent lenders charge. The trade-off for borrowers is higher cost (SOFR+275-500 bps) but significantly more flexibility: higher leverage (up to 80% LTV / 85% LTC), interest-only payments during the business plan execution period, future funding for capital improvements, and the ability to close in 10 to 21 days.
+For middle-market deals with transitional business plans, value-add multifamily, lease-up industrial, hotel repositioning, retail remerchandising, debt funds are the primary capital source. These private credit platforms raise institutional capital (pension funds, endowments, insurance companies, family offices) and deploy it into short-term commercial real estate loans at higher yields than permanent lenders charge. The trade-off for borrowers is higher cost (SOFR+275-500 bps) but significantly more flexibility: higher leverage (up to 75% LTV or LTC on the senior loan), interest-only payments during the business plan execution period, future funding for capital improvements, and the ability to close in 10 to 21 days.
 
 At the $10M-$50M level, debt fund appetite is robust. Most institutional debt funds have sweet spots between $15M and $75M, making the middle market their core target. Commercial Lending Solutions maintains relationships with over 200 debt fund and private credit platforms, each with distinct appetites by geography, property type, deal size, and leverage tolerance. This depth of relationships allows us to match each transitional deal with the fund whose specific mandate aligns with the deal's risk profile.
 
@@ -199,7 +199,7 @@ Middle-market transactions encompass a wide range of structures tailored to the 
 
 ### Bridge / Transitional
 
-- **Debt Funds:** SOFR+275-500, up to 80% LTV / 85% LTC, 1-3yr + extensions
+- **Debt Funds:** SOFR+275-500, up to 75% LTV or LTC on the senior loan, 1-3yr + extensions
 - **Bank Bridge:** SOFR+200-350, up to 70% LTV, 2-5yr
 - **Mezzanine/Pref:** 10-15% coupon, fills to 85-90% LTC
 - **Construction:** SOFR+300-450, up to 65% LTC, 2-4yr
@@ -267,14 +267,14 @@ The following anonymized case studies illustrate the range of structures, capita
 - **Property:** 185,000 SF industrial distribution facility in a major Midwest logistics market, 60% occupied at acquisition
 - **Acquisition Price:** $22.5M ($121/SF, well below replacement cost of $165/SF)
 - **Stabilized NOI Projection:** $1.98M at 95% occupancy
-- **Phase 1, Bridge Loan:** $18.0M from a national debt fund
+- **Phase 1, Bridge Loan:** $17.8M from a national debt fund ($16.6M at closing plus $1.2M of future funding)
 - **Bridge Rate:** SOFR+350 bps (7.85% all-in at closing)
-- **Bridge LTC:** 80% of total cost basis (acquisition + TI/LC budget)
+- **Bridge LTC:** 75% of the $23.7M total cost basis (acquisition plus TI/LC budget)
 - **Bridge Term:** 24 months initial + two 6-month extensions
 - **Bridge Structure:** Interest-only, with $1.2M future funding for tenant improvements and leasing commissions
 - **Phase 2, Permanent Refinance:** CMBS conduit at 6.25% fixed, $22.5M (75% of stabilized value of $30M), 10-year term, non-recourse
 - **Timeline:** Bridge closed in 21 days; lease-up achieved 95% occupancy in 14 months; permanent refinance closed in month 16
-- **Outcome:** Coordinated both the bridge and permanent financing from the outset. Borrower acquired below replacement cost, executed the business plan, and refinanced into non-recourse permanent financing with $4.5M in cash-out above their total investment basis.
+- **Outcome:** Coordinated both the bridge and permanent financing from the outset. Borrower acquired below replacement cost, executed the business plan, and refinanced into non-recourse permanent financing that repaid the bridge and returned about $4.7M of equity.
 
 ### Case Study 3: $35M Anchored Retail Refinance
 

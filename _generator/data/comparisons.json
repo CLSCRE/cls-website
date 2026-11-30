@@ -511,7 +511,7 @@
       },
       {
         "feature": "Maximum LTV",
-        "side_a": "75 to 80 percent LTC, up to 85 percent on lower leverage",
+        "side_a": "Up to 75 percent LTC",
         "side_b": "65 to 75 percent LTC"
       },
       {
@@ -583,7 +583,7 @@
     "decision_framework": [
       "Solve for cost of capital adjusted for execution certainty. Bridge debt funds cost 150 to 400 basis points more than bank balance sheet, but they will close on transitional deals that banks decline. The question is not which is cheaper at a coupon level, but which actually closes on your deal at the leverage you need.",
       "Recourse versus non-recourse is a structural decision. Most institutional sponsors and syndicates require non-recourse execution as a fund mandate. For these sponsors, bank balance sheet is generally off the table because most banks require some form of recourse on transitional assets. Sponsors with personal balance sheets willing to provide recourse can access the cheaper bank execution.",
-      "Leverage matters disproportionately on value-add. A 5 percent difference in LTC ($1M of equity savings on a $20M deal) at the front end can mean the difference between making the deal pencil and walking away. Bridge debt funds will quote 75 to 80 percent LTC on heavy value-add where banks cap at 65 to 70 percent.",
+      "Leverage matters disproportionately on value-add. A 5 percent difference in LTC ($1M of equity savings on a $20M deal) at the front end can mean the difference between making the deal pencil and walking away. Bridge debt funds will quote up to 75 percent LTC on heavy value-add where banks cap at 65 to 70 percent.",
       "Speed-to-close matters when the seller has a competing bid or when the loan is a 1031 takedown with a hard deadline. Debt funds routinely close in 30 to 45 days from signed application; banks routinely take 60 to 75 days through credit committee. On a tight timeline, the bank pricing advantage may not survive the execution risk."
     ],
     "real_deal_example": "On a 188-unit Class C multifamily acquisition in a Sun Belt MSA at 71 percent occupancy with a $4M renovation budget and a 12-month stabilization plan, two competing executions emerged. A regional bank quoted at SOFR + 285 (8.20 percent all-in at the time), 65 percent LTC, with full recourse and a slow 75-day close timeline. A national bridge debt fund quoted at SOFR + 425 (9.60 percent all-in), 75 percent LTC, non-recourse, with future funding for the renovation and a 35-day close. The sponsor was a private equity syndicate with a non-recourse mandate, so the bank execution was disqualified at the structural level. The debt fund quote closed on time and delivered the additional 10 percent of LTC, which freed up $1.4M of equity for the next acquisition. The 140 basis point cost-of-capital premium was viewed as the cost of execution and structure, not a comparable rate to the bank quote.",
@@ -1481,7 +1481,7 @@
       {
         "feature": "Maximum LTV / LTC",
         "side_a": "60 to 70 percent (asset-focused)",
-        "side_b": "70 to 80 percent LTC (sponsor and asset)"
+        "side_b": "65 to 75 percent LTC (sponsor and asset)"
       },
       {
         "feature": "Underwriting",
@@ -1777,7 +1777,7 @@
       "title": "Bridge to Perm vs Direct Permanent Financing | Commercial Lending Solutions",
       "meta_description": "Side-by-side comparison of bridge-to-permanent and direct permanent financing strategies for commercial real estate. When each strategy wins, capital costs, and execution differences."
     },
-    "lead": "Two-step bridge-to-permanent and direct permanent represent the two foundational approaches to financing transitional commercial real estate. Bridge to perm acquires the property with bridge debt (90 to 365 day to 36 month term, 70 to 80 percent LTC, floating rate at SOFR + 350 to 700) and refinances into permanent debt (agency, life co, CMBS) at stabilization. Direct permanent skips the bridge step and underwrites the deal as a single permanent loan at acquisition. The choice depends on property condition, occupancy, sponsor profile, and how much value-add the deal contemplates.",
+    "lead": "Two-step bridge-to-permanent and direct permanent represent the two foundational approaches to financing transitional commercial real estate. Bridge to perm acquires the property with bridge debt (90 to 365 day to 36 month term, 65 to 75 percent LTC, floating rate at SOFR + 350 to 700) and refinances into permanent debt (agency, life co, CMBS) at stabilization. Direct permanent skips the bridge step and underwrites the deal as a single permanent loan at acquisition. The choice depends on property condition, occupancy, sponsor profile, and how much value-add the deal contemplates.",
     "table": [
       {
         "feature": "Number of loans",
@@ -1791,7 +1791,7 @@
       },
       {
         "feature": "Leverage at acquisition",
-        "side_a": "70 to 80 percent LTC",
+        "side_a": "65 to 75 percent LTC",
         "side_b": "65 to 75 percent LTV (stabilized only)"
       },
       {
@@ -1846,7 +1846,7 @@
       "Value-add or repositioning plan (renovation, rebrand, operational improvements)",
       "Sponsor needs CapEx capital embedded in the loan structure",
       "Sponsor profile or property characteristics fall outside agency / life co / CMBS standards at acquisition",
-      "Sponsor wants 70 to 80 percent LTC leverage at acquisition; perm caps at 75 percent LTV stabilized",
+      "Sponsor wants 65 to 75 percent LTC leverage at acquisition; perm caps at 75 percent LTV stabilized",
       "Acquisition with a tight close timeline (bridge debt funds close in 30 to 45 days; agency takes 55 to 75)"
     ],
     "when_b_intro": "Direct permanent wins on stabilized properties where the bridge step would add unnecessary cost and execution risk. Sponsors with stabilized acquisitions and strong profiles save 200 to 400 basis points of bridge premium by going straight to permanent financing.",
@@ -5574,7 +5574,7 @@
     "faqs": [
       {
         "q": "What is the main difference between a bridge loan and a construction loan?",
-        "a": "A bridge loan finances an existing building with in-place income, typically at 65 to 80 percent of as-is value, while a construction loan finances a ground-up development or major adaptive reuse project at 65 to 75 percent of total project cost. Bridge underwriters focus on lease-up velocity and exit cap rate. Construction underwriters focus on contractor performance, budget contingency, and completion guarantees. The two products are not interchangeable."
+        "a": "A bridge loan finances an existing building with in-place income, typically at 65 to 75 percent of as-is value, while a construction loan finances a ground-up development or major adaptive reuse project at 65 to 75 percent of total project cost. Bridge underwriters focus on lease-up velocity and exit cap rate. Construction underwriters focus on contractor performance, budget contingency, and completion guarantees. The two products are not interchangeable."
       },
       {
         "q": "Can a debt fund provide both bridge and construction loans?",
@@ -8989,7 +8989,7 @@
       },
       {
         "feature": "Maximum LTV",
-        "side_a": "65 to 75 percent (permanent, stabilized); 70 to 80 percent (bridge, on cost)",
+        "side_a": "65 to 75 percent (permanent, stabilized); 65 to 75 percent (bridge, on cost)",
         "side_b": "65 to 70 percent (permanent, stabilized); 70 to 80 percent (bridge, on cost)"
       },
       {

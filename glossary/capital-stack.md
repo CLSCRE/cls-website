@@ -2,7 +2,7 @@
 
 > The capital stack is the priority order of senior debt, mezzanine, preferred equity, and common equity in a CRE deal. How each layer prices and who funds it.
 
-Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated July 2026
+Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated November 2026
 
 **Definition:** The capital stack is the complete structure of capital financing a commercial real estate asset, organized by repayment priority. Senior debt sits at the bottom with first claim on cash flow and sale proceeds, followed by mezzanine debt, then preferred equity, with common equity at the top absorbing first losses and capturing residual upside. Each layer up the stack carries greater risk and demands a higher return, which is why blended cost of capital rises as leverage increases.
 
@@ -18,7 +18,7 @@ How Lenders Use It
 
 ## Capital Stack: What the Market Actually Requires
 
-Every commercial real estate transaction is a capital stack decision, whether the sponsor thinks of it that way or not. The senior layer is the cheapest money in the deal and comes from banks, life insurance companies, agency lenders, CMBS conduits, or debt funds, each with its own leverage ceiling. Life companies rarely stretch past 65 percent of value, banks cluster in the 60 to 70 percent range, and debt funds will push a stretch senior to 75 or 80 percent of cost on transitional deals. Everything the senior will not fund must come from more expensive layers above it.
+Every commercial real estate transaction is a capital stack decision, whether the sponsor thinks of it that way or not. The senior layer is the cheapest money in the deal and comes from banks, life insurance companies, agency lenders, CMBS conduits, or debt funds, each with its own leverage ceiling. Life companies rarely stretch past 65 percent of value, banks cluster in the 60 to 70 percent range, and debt funds will push a stretch senior to 75 percent of cost on transitional deals. Everything the senior will not fund must come from more expensive layers above it.
 
 Mezzanine debt and preferred equity fill the gap between senior proceeds and the equity a sponsor wants to invest. Mezzanine is a loan secured by a pledge of ownership interests in the property-owning entity, preferred equity is an investment inside the ownership structure itself, and both price well above senior debt because they absorb losses sooner. Debt funds and mortgage REITs dominate the mezzanine market, while family offices and institutional investors write most preferred equity checks. Common equity sits at the top: last to be paid, first to be wiped out, and the only layer with uncapped upside.
 

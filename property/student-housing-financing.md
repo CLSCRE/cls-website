@@ -56,10 +56,10 @@ Student housing financing is fully institutional at top-tier universities, with 
 | Freddie Mac Optigo (student) | 5.75 to 6.25 percent (10-year fixed) | 70 to 75 percent | Stabilized PBSA $10M+ at Tier 1 and Tier 2 universities |
 | Life insurance company | 5.65 to 6.15 percent (10-year fixed) | 60 to 65 percent | Trophy student housing at top R1 universities |
 | CMBS conduit | 6.25 to 7.00 percent (10-year fixed) | 65 to 70 percent | Stabilized $15M+ student housing at solid university markets |
-| Debt fund (student) | 8.50 to 11.00 percent (SOFR + 425 to 700) | 70 to 80 percent LTC | Construction, lease-up, or transitional student housing |
+| Debt fund (student) | 8.50 to 11.00 percent (SOFR + 425 to 700) | 65 to 75 percent LTC | Construction, lease-up, or transitional student housing |
 | Construction bank balance sheet | SOFR + 275 to 400 (7.60 to 8.85 percent) | 60 to 70 percent LTC | Construction with sponsor recourse and depository relationship |
 
-Pricing is indicative and reflects active CLS CRE quote pipeline as of April 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
+Pricing is indicative and reflects active CLS CRE quote pipeline as of November 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
 
 Deal Profile
 

@@ -2,7 +2,7 @@
 
 > A hard money loan is fast, collateral-based CRE financing for deadlines banks cannot meet. Typical leverage, costs, use cases, and how it differs from bridge.
 
-Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated July 2026
+Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated November 2026
 
 **Definition:** A hard money loan is short-term commercial real estate financing from private lenders who underwrite primarily to the collateral's value rather than the borrower's credit, the property's cash flow, or a polished business plan. Approval and closing can happen in days, leverage is conservative, typically 50 to 65 percent of value, and pricing is the highest in the debt market. It is speed-and-certainty capital for situations institutional lenders cannot or will not touch.
 
@@ -36,7 +36,7 @@ FAQ
 
 When speed or circumstances rule out institutional debt and the hold will be short: a loan maturity the current lender will not extend, an auction or no-contingency purchase, a discounted payoff with a hard deadline, a partner buyout, or a property condition institutional lenders will not touch. The test is whether the cost of the loan is smaller than the value of the deadline it meets. If a conventional lender can close within your timeline, hard money is almost never the right answer.
 
-Underwriting focus and lender type. Institutional bridge lenders, meaning debt funds and mortgage REITs, underwrite the sponsor's business plan and stabilized income, advance 65 to 80 percent of cost, and take weeks of diligence. Hard money lenders, meaning private capital, underwrite the collateral's liquidation value, advance 50 to 65 percent, and can close in days with minimal documentation. Bridge is cheaper and bigger; hard money is faster and simpler. Many borrowers use hard money to hit a deadline, then refinance into institutional bridge or permanent debt soon after.
+Underwriting focus and lender type. Institutional bridge lenders, meaning debt funds and mortgage REITs, underwrite the sponsor's business plan and stabilized income, advance 65 to 75 percent of cost, and take weeks of diligence. Hard money lenders, meaning private capital, underwrite the collateral's liquidation value, advance 50 to 65 percent, and can close in days with minimal documentation. Bridge is cheaper and bigger; hard money is faster and simpler. Many borrowers use hard money to hit a deadline, then refinance into institutional bridge or permanent debt soon after.
 
 ﻿
 

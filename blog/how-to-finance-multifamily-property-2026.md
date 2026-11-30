@@ -58,7 +58,7 @@ Bank loans are particularly useful for smaller multifamily (2-20 units) and prop
 Value-add apartment investing â€” acquiring underperforming buildings, renovating units, increasing rents, and refinancing into permanent debt â€” is one of the most proven wealth-building strategies in real estate. Bridge loans make this strategy possible:
 
 - **Rates:** 8.00% to 10.50% (SOFR-based floating)
-- **LTV:** Up to 80% of purchase price, 85-90% of total cost
+- **LTV:** Up to 75% of purchase price, or up to 75% of total cost
 - **Terms:** 24 months + extensions
 - **Interest-Only:** Yes, for the full term
 - **Renovation Budget:** Lenders will fund 100% of the rehab budget (held back and drawn in stages)
@@ -112,7 +112,7 @@ Regardless of the loan type, every multifamily lender evaluates these core metri
 
 **Underestimating renovation costs.** Value-add budgets consistently come in over plan. Build a 15-20% contingency into every renovation budget.
 
-**Overleveraging on bridge.** Just because a bridge lender will go to 80% LTV does not mean you should. Higher leverage increases risk and limits your ability to weather unexpected challenges.
+**Overleveraging on bridge.** Just because a bridge lender will go to 75% LTV does not mean you should. Higher leverage increases risk and limits your ability to weather unexpected challenges.
 
 **Ignoring the exit.** Your bridge loan exit strategy (refinance into permanent debt) should be underwritten before you close the bridge. If the numbers do not work at stabilization, reconsider the acquisition.
 
@@ -164,7 +164,7 @@ Agency multifamily rates are 5.25%-6.00% for stabilized properties. Bank loans a
 
 Down payment requirements vary by loan type: agency loans require 20-25%, bank loans 25-30%, bridge loans 20-30%, and DSCR loans 20-25%. The exact requirement depends on property performance, borrower experience, and lender guidelines.
 
-A bridge loan is typically the best option for value-add multifamily, offering up to 80% LTV and 85-90% of total cost including renovation budget, with interest-only payments during the 24-month business plan. The exit strategy is refinancing into agency permanent debt once stabilized.
+A bridge loan is typically the best option for value-add multifamily, offering up to 75% LTV, or up to 75% of total cost including renovation budget, with interest-only payments during the 24-month business plan. The exit strategy is refinancing into agency permanent debt once stabilized.
 
 Yes, agency loans (Fannie Mae/Freddie Mac) are non-recourse with standard carve-outs. This is one of the key advantages of multifamily financing. Most bridge loans and DSCR loans also offer non-recourse options for experienced sponsors.
 

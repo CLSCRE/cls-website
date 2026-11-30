@@ -56,10 +56,10 @@ SNF financing leans heavily on HUD 232 for long-term hold strategies, supplement
 | HUD 232 (refinance) |  | Up to 85% on refinance with prior HUD | Existing HUD-financed SNF refinance |
 | Specialty healthcare lender |  | 65 to 75 percent | Mid-market SNF $5M to $25M with operator experience |
 | Conventional bank balance sheet |  | 60 to 70 percent | Established multi-facility operators with depository |
-| Bridge debt fund (SNF) |  | 70 to 80 percent LTC | Acquisition + turnaround or value-add |
+| Bridge debt fund (SNF) |  | 65 to 75 percent LTC | Acquisition + turnaround or value-add |
 | Private REIT / sale-leaseback |  | 100 percent | Vertically integrated operators freeing up capital |
 
-Pricing is indicative and reflects active CLS CRE quote pipeline as of April 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
+Pricing is indicative and reflects active CLS CRE quote pipeline as of November 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
 
 Deal Profile
 

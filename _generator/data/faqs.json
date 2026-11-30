@@ -575,7 +575,7 @@
       },
       {
         "q": "What rates and leverage do acquisition bridge loans carry?",
-        "a": "Rates generally run 7.50% to 12.00%, interest-only, with leverage up to 80% of the purchase price and non-recourse available on larger institutional transactions. Expect one to two points of origination and, in many cases, an exit fee or minimum interest period. Price the total cost of capital across the hold, not the coupon alone."
+        "a": "Rates generally run 7.50% to 12.00%, interest-only, with leverage up to 75% of the purchase price and non-recourse available on larger institutional transactions. Expect one to two points of origination and, in many cases, an exit fee or minimum interest period. Price the total cost of capital across the hold, not the coupon alone."
       },
       {
         "q": "How fast can an acquisition bridge loan close?",
@@ -597,7 +597,7 @@
       },
       {
         "q": "How much leverage can I get on a value-add deal?",
-        "a": "Up to 85% of total cost, purchase plus capital improvements, for strong sponsors with a credible business plan. Two constraints usually bind before that ceiling: the as-is advance the lender will make against the acquisition on day one, and a stabilized loan-to-value test that caps total dollars regardless of how the cost stack is built."
+        "a": "Up to 75% of total cost, purchase plus capital improvements, for strong sponsors with a credible business plan. Two constraints usually bind before that ceiling: the as-is advance the lender will make against the acquisition on day one, and a stabilized loan-to-value test that caps total dollars regardless of how the cost stack is built."
       },
       {
         "q": "What rates and loan sizes apply to value-add bridge loans?",
@@ -637,7 +637,7 @@
       },
       {
         "q": "What are current multifamily bridge loan rates and leverage?",
-        "a": "Rates generally run 7.00% to 11.50%, interest-only, with leverage up to 80% of cost including renovation dollars. Loan sizes start at $2 million and reach $75 million and above. Multifamily draws the deepest bridge lender pool of any property type, so pricing on a clean, well-sponsored deal sits at the low end of that range."
+        "a": "Rates generally run 7.00% to 11.50%, interest-only, with leverage up to 75% of cost including renovation dollars. Loan sizes start at $2 million and reach $75 million and above. Multifamily draws the deepest bridge lender pool of any property type, so pricing on a clean, well-sponsored deal sits at the low end of that range."
       },
       {
         "q": "How do lenders underwrite a value-add apartment deal?",
@@ -662,8 +662,8 @@
         "a": "Industrial bridge loans price at SOFR plus 225 to 450 basis points, with floors common, interest-only, with leverage up to 75% of cost and loan sizes from $2 million to $75 million and above. Capital comes from debt funds, bridge platforms, banks, life companies, and CMBS conduits. Commercial Lending Solutions arranges these loans and matches each deal to the lenders active in that submarket."
       },
       {
-        "q": "Why is industrial bridge leverage capped lower than multifamily?",
-        "a": "Industrial bridge leverage tops out around 75% of cost versus 80% for apartments because industrial cash flow is tenant-concentrated. A single vacancy in a 200,000 square foot box takes income to zero, while an apartment property loses one unit of many. Lenders size to that binary risk and to re-tenanting time in the submarket."
+        "q": "Why do industrial bridge loans often size below the leverage cap?",
+        "a": "Senior bridge leverage tops out around 75% of cost for industrial and apartments alike, and industrial loans often size below that cap because industrial cash flow is tenant-concentrated. A single vacancy in a 200,000 square foot box takes income to zero, while an apartment property loses one unit of many. Lenders size to that binary risk and to re-tenanting time in the submarket."
       },
       {
         "q": "How long does an industrial bridge loan take to close, and what slows it down?",
@@ -811,7 +811,7 @@
       },
       {
         "q": "What rates and leverage are available on build-to-rent financing?",
-        "a": "Build-to-rent construction pricing generally runs 6.75% to 11.00%, with leverage up to 80% of total project cost. Debt funds and dedicated BTR bridge platforms are the most active sources, and banks stay competitive for sponsors who bring depository relationships. Payments are interest-only during construction, with an interest reserve funded inside the loan."
+        "a": "Build-to-rent construction pricing generally runs 6.75% to 11.00%, with leverage up to 75% of total project cost. Debt funds and dedicated BTR bridge platforms are the most active sources, and banks stay competitive for sponsors who bring depository relationships. Payments are interest-only during construction, with an interest reserve funded inside the loan."
       },
       {
         "q": "How long does it take to close a BTR construction loan?",
@@ -1041,7 +1041,7 @@
       },
       {
         "q": "What is the typical LTV for multifamily financing?",
-        "a": "Multifamily LTV ratios range from 65% to 80%, depending on the lender type. Agency programs can offer up to 80% LTV, while banks and life companies typically cap at 70-75%. Bridge loans for value-add multifamily may go up to 75-80% of as-is value."
+        "a": "Multifamily LTV ratios range from 65% to 80%, depending on the lender type. Agency programs can offer up to 80% LTV, while banks and life companies typically cap at 70-75%. Bridge loans for value-add multifamily may go up to 75% of as-is value."
       },
       {
         "q": "How do I qualify for agency multifamily financing?",
@@ -1181,7 +1181,7 @@
       },
       {
         "q": "What is the typical LTV for self-storage loans?",
-        "a": "Permanent self-storage loans typically offer 65-75% LTV from banks and life companies, up to 75% from CMBS lenders. SBA 504 financing can reach 85-90% LTV for owner-operators. Bridge loans for value-add or lease-up situations typically max at 70-80% of as-is value."
+        "a": "Permanent self-storage loans typically offer 65-75% LTV from banks and life companies, up to 75% from CMBS lenders. SBA 504 financing can reach 85-90% LTV for owner-operators. Bridge loans for value-add or lease-up situations typically max at 65-75% of as-is value."
       }
     ],
     "data-centers": [

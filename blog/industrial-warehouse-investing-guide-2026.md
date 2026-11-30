@@ -72,7 +72,7 @@ Industrial properties benefit from strong lender appetite across all capital sou
 
 **SBA 504 (Owner-Occupied):** Blended rate of 5.50%-6.50%, up to 90% financing. The best option for business owners purchasing their warehouse or manufacturing facility.
 
-**Bridge Loans (Value-Add):** 8.00%-10.00%, up to 80% LTV. For acquiring vacant or underperforming industrial properties with a lease-up business plan.
+**Bridge Loans (Value-Add):** 8.00%-10.00%, up to 75% LTV. For acquiring vacant or underperforming industrial properties with a lease-up business plan.
 
 ## Underwriting an Industrial Investment
 

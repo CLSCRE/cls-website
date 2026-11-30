@@ -31,7 +31,7 @@ A bridge loan is short-term financing designed to "bridge" the gap between acqui
 
 - **Terms:** 12-36 months, typically interest-only
 - **Rates:** SOFR + 300-500 bps (8.00%-10.50% all-in)
-- **LTV:** Up to 75-80% of purchase price, sometimes 80-90% of cost with rehab budget
+- **LTV:** Up to 75% of purchase price, or up to 75% of total cost with the rehab budget
 - **Lenders:** Debt funds, private lenders, some banks
 
 Bridge loans are built for properties in transition â€” value-add renovations, lease-up situations, repositioning, or properties that don't yet qualify for permanent financing. They're more expensive but far more flexible.

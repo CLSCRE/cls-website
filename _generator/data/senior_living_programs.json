@@ -17,7 +17,7 @@
         "typical_lease_term": "Month-to-month residency agreements with strong retention for residents who can afford quality care",
         "building_specs": "Residential-style construction, 40 to 150 units typical, common dining, activity spaces, secured memory care wings",
         "most_competitive_lender": "HUD 232 for stabilized fully licensed facilities, life companies for institutional operators in primary markets",
-        "ltv_ranges": "80 to 85 percent HUD, 65 to 70 percent life co, 70 to 75 percent CMBS, 75 to 80 percent bridge",
+        "ltv_ranges": "80 to 85 percent HUD, 65 to 70 percent life co, 70 to 75 percent CMBS, 65 to 75 percent bridge",
         "rate_environment_2026": "HUD 232 fixed 40-year at 5.5 to 6.5 percent all-in, life co 175 to 250 over 10-year, bridge SOFR plus 350 to 550"
       },
       "seo": {
@@ -42,7 +42,7 @@
         "building_specs": "Fully secured perimeter, wayfinding design, sensory spaces, secured courtyard, 40 to 80 units typical, clustered unit neighborhoods",
         "staffing_cost_weight": "Staffing is 55 to 70 percent of operating expenses, making operator quality the dominant underwriting variable",
         "most_competitive_lender": "Specialty seniors housing debt funds for lease-up, HUD 232 for stabilized with licensed operator",
-        "ltv_ranges": "70 to 80 percent HUD 232 on stabilized, 60 to 70 percent life co, 75 to 85 percent bridge with recourse",
+        "ltv_ranges": "70 to 80 percent HUD 232 on stabilized, 60 to 70 percent life co, 65 to 75 percent bridge with recourse",
         "rate_environment_2026": "Bridge SOFR plus 400 to 600 reflecting operator risk premium, permanent HUD or life co 175 to 275 over for stabilized"
       },
       "seo": {
@@ -68,7 +68,7 @@
         "typical_lease_term": "Annual leases with strong 80 to 90 percent renewal rates among established communities",
         "building_specs": "Apartment-style or cottage configurations, resort-style amenities, clubhouse, fitness, pools, dining optional",
         "most_competitive_lender": "Fannie Mae and Freddie Mac for qualifying 55-plus with proper income and age restrictions",
-        "ltv_ranges": "65 to 75 percent agency, 60 to 70 percent life co, 70 to 75 percent CMBS, up to 80 percent bridge",
+        "ltv_ranges": "65 to 75 percent agency, 60 to 70 percent life co, 70 to 75 percent CMBS, up to 75 percent bridge",
         "rate_environment_2026": "Agency IL 175 to 225 over 10-year, life co 150 to 200 over 10-year for Class A stabilized"
       },
       "seo": {

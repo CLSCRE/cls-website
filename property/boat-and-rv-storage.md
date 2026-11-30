@@ -58,9 +58,9 @@ Boat and RV storage borrows from the self-storage lender playbook but with a mea
 | Conventional bank | 7.00 to 8.50 percent | 65 to 70 percent | Stabilized smaller deals with depository relationship |
 | CMBS conduit | 7.25 to 8.25 percent | 65 to 70 percent | Stabilized $10M+ with strong sponsor and 1.30x+ DSCR |
 | Life insurance company | 6.75 to 7.75 percent | 55 to 65 percent | Trophy condo storage or climate-controlled $15M+ with deep sponsor track record |
-| Private credit / debt fund | 9.50 to 12.00 percent (SOFR + 425 to 700) | 70 to 80 percent LTC | Lease-up, value-add, ground-up at higher leverage |
+| Private credit / debt fund | 9.50 to 12.00 percent (SOFR + 425 to 700) | 65 to 75 percent LTC | Lease-up, value-add, ground-up at higher leverage |
 
-Pricing is indicative and reflects active CLS CRE quote pipeline as of April 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
+Pricing is indicative and reflects active CLS CRE quote pipeline as of November 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
 
 Deal Profile
 

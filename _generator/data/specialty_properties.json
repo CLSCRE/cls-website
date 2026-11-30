@@ -87,7 +87,7 @@
       {
         "source": "Private credit / debt fund",
         "rate": "9.50 to 12.00 percent (SOFR + 425 to 700)",
-        "ltv": "70 to 80 percent LTC",
+        "ltv": "65 to 75 percent LTC",
         "best_fit": "Lease-up, value-add, ground-up at higher leverage"
       }
     ],
@@ -938,7 +938,7 @@
       {
         "source": "Private credit / debt fund",
         "rate": "9.00 to 13.00 percent",
-        "ltv": "70 to 80 percent LTC",
+        "ltv": "65 to 75 percent LTC",
         "best_fit": "Roll-ups, ground-up development at higher leverage, $10M+"
       },
       {
@@ -1005,7 +1005,7 @@
       },
       {
         "q": "Can hard money or private credit fund car wash construction?",
-        "a": "Yes. Private credit and bridge debt fund lenders are active in car wash construction at higher leverage (up to 80 percent LTC) for sponsors who do not fit SBA 504 special-purpose constraints or who need faster execution. Pricing is materially higher than SBA but the leverage and speed can justify the cost."
+        "a": "Yes. Private credit and bridge debt fund lenders are active in car wash construction at higher leverage (up to 75 percent LTC) for sponsors who do not fit SBA 504 special-purpose constraints or who need faster execution. Pricing is materially higher than SBA but the leverage and speed can justify the cost."
       },
       {
         "q": "What environmental issues affect car wash financing?",
@@ -1808,7 +1808,7 @@
       {
         "source": "Bridge debt fund (SFR aggregation)",
         "rate": "9.00 to 12.00 percent",
-        "ltv": "70 to 80 percent LTC",
+        "ltv": "65 to 75 percent LTC",
         "best_fit": "Aggregation strategies, value-add, BRRR portfolios in build-up phase"
       },
       {
@@ -1870,7 +1870,7 @@
       },
       {
         "q": "Can a value-add SFR portfolio be financed?",
-        "a": "Yes. Bridge debt funds and specialty SFR debt funds finance value-add SFR aggregation strategies at 70 to 80 percent LTC during the build-up and renovation phase, with refinance into agency or securitization at portfolio stabilization."
+        "a": "Yes. Bridge debt funds and specialty SFR debt funds finance value-add SFR aggregation strategies at 65 to 75 percent LTC during the build-up and renovation phase, with refinance into agency or securitization at portfolio stabilization."
       },
       {
         "q": "Who are the major institutional SFR operators?",
@@ -1980,7 +1980,7 @@
       {
         "source": "Debt fund (student)",
         "rate": "8.50 to 11.00 percent (SOFR + 425 to 700)",
-        "ltv": "70 to 80 percent LTC",
+        "ltv": "65 to 75 percent LTC",
         "best_fit": "Construction, lease-up, or transitional student housing"
       },
       {
@@ -3503,7 +3503,7 @@
       {
         "source": "Bridge debt fund (cold storage)",
         "cost": "9.00 to 12.00% (SOFR + 425 to 700)",
-        "ltv": "70 to 80 percent LTC",
+        "ltv": "65 to 75 percent LTC",
         "best_fit": "Construction, lease-up, value-add"
       },
       {
@@ -3670,7 +3670,7 @@
       {
         "source": "Bridge debt fund",
         "cost": "9.00 to 12.00% (SOFR + 425 to 700)",
-        "ltv": "70 to 80 percent LTC",
+        "ltv": "65 to 75 percent LTC",
         "best_fit": "Acquisition + lease-up, value-add IOS"
       },
       {
@@ -4322,7 +4322,7 @@
       {
         "source": "Bridge debt fund",
         "cost": "9.00 to 12.00%",
-        "ltv": "70 to 80 percent LTC",
+        "ltv": "65 to 75 percent LTC",
         "best_fit": "Acquisition + image program upgrade or relocation"
       },
       {
@@ -4656,7 +4656,7 @@
       {
         "source": "Bridge debt fund (SNF)",
         "cost": "9.50 to 13.00%",
-        "ltv": "70 to 80 percent LTC",
+        "ltv": "65 to 75 percent LTC",
         "best_fit": "Acquisition + turnaround or value-add"
       },
       {
@@ -7226,7 +7226,7 @@
       {
         "source": "Bridge debt fund (STR aggregation)",
         "rate": "9.50 to 12.00%",
-        "ltv": "70 to 80% LTC",
+        "ltv": "65 to 75% LTC",
         "best_fit": "STR portfolio aggregation strategies"
       },
       {

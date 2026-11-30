@@ -2,7 +2,7 @@
 
 > Loan-to-cost ratio sets how much of a construction or bridge budget a lender will fund. Typical LTC by lender type, worked example, and the equity math inside.
 
-Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated July 2026
+Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated November 2026
 
 **Definition:** The loan-to-cost ratio (LTC) is a loan amount expressed as a percentage of a project's total cost, including land, hard construction costs, soft costs, and typically financing costs and contingency. Used chiefly in construction and heavy value-add lending, LTC determines how much equity the sponsor must contribute: a 65% LTC construction loan on a $20,000,000 budget funds $13,000,000 and requires $7,000,000 of equity.
 
@@ -20,7 +20,7 @@ How Lenders Use It
 
 LTC is the sizing language of construction and heavy value-add lending, and the first fight is over the denominator. Total project cost usually includes land, hard costs, soft costs, financing costs, and contingency, but lenders differ on the details: some credit the developer fee as a cost, effectively letting you finance part of it, while others strip it; some cap land at your basis, while others will recognize appraised value on entitled land you have held for years. That last point is real money: land lift recognized as equity can substitute for cash at closing.
 
-Ranges by capital source are well established. Banks fund ground-up construction at roughly 60% to 65% of cost, generally with completion guarantees and some recourse. Debt funds stretch to 75% and sometimes 85% of cost for strong sponsors, non-recourse, at meaningfully higher pricing. HUD-insured construction financing can reach up to 85% of cost for multifamily projects, at the price of a longer process. Life insurance companies do selective construction-to-perm lending for institutional sponsors at conservative leverage. Nearly every construction lender also applies a second test, a maximum loan-to-value on the as-complete or as-stabilized appraisal, and sizes to whichever constraint produces the smaller loan.
+Ranges by capital source are well established. Banks fund ground-up construction at roughly 60% to 65% of cost, generally with completion guarantees and some recourse. Debt funds stretch to 75% of cost for strong sponsors, non-recourse, at meaningfully higher pricing. HUD-insured construction financing can reach up to 85% of cost for multifamily projects, at the price of a longer process. Life insurance companies do selective construction-to-perm lending for institutional sponsors at conservative leverage. Nearly every construction lender also applies a second test, a maximum loan-to-value on the as-complete or as-stabilized appraisal, and sizes to whichever constraint produces the smaller loan.
 
 The mechanics matter after closing too. Equity goes in first: the lender funds nothing until the borrower's required equity is fully spent, and cost overruns are the borrower's problem, which is why contingency sizing gets negotiated hard. Common borrower mistakes include comparing LTC quotes from lenders who define cost differently, assuming deferred developer fee counts as equity everywhere, omitting interest carry from the budget, and treating the LTC quote as the binding number when the as-stabilized LTV or debt yield test is actually what sizes the loan.
 
@@ -36,7 +36,7 @@ FAQ
 
 ## LTC: FAQ
 
-Banks typically fund 60% to 65% of total project cost on ground-up construction, usually with completion guarantees and some recourse. Debt funds stretch to 75% and sometimes 85% of cost for strong sponsors, non-recourse, at materially higher pricing. HUD-insured construction loans can reach 85% or more of cost for market-rate multifamily and higher for affordable projects. Nearly all construction lenders also test the loan against a maximum as-complete or as-stabilized LTV and fund to whichever constraint produces the smaller number, so the advertised LTC is not always what the deal achieves.
+Banks typically fund 60% to 65% of total project cost on ground-up construction, usually with completion guarantees and some recourse. Debt funds stretch to 75% of cost for strong sponsors, non-recourse, at materially higher pricing. HUD-insured construction loans can reach 85% or more of cost for market-rate multifamily and higher for affordable projects. Nearly all construction lenders also test the loan against a maximum as-complete or as-stabilized LTV and fund to whichever constraint produces the smaller number, so the advertised LTC is not always what the deal achieves.
 
 The standard components are land, hard construction costs, soft costs such as architecture, engineering, permits, and legal, financing costs and interest carry, and contingency. The negotiable edges are where deals are won: some lenders credit part of the developer fee as a cost while others strip it, and land is usually counted at your basis, but entitled land held for years can sometimes be credited at appraised value, which recognizes the lift as equity and reduces the cash you must bring. Always confirm how a lender defines cost before comparing LTC quotes, because a higher LTC on a narrower cost basis can fund fewer actual dollars.
 

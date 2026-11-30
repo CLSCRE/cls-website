@@ -16,7 +16,7 @@ Side-by-Side
 | --- | --- | --- |
 | Rate range (indicative) | 5.75 to 7.25 percent (stabilized); 6.50 to 8.50 percent (lease-up bridge) | 5.75 to 7.00 percent (stabilized); 6.25 to 8.00 percent (value-add bridge) |
 | Loan size band | $2M to $50M+ (permanent); $2M to $30M (bridge/construction) | $2M to $50M+ (permanent); $2M to $50M (bridge/construction) |
-| Maximum LTV | 65 to 75 percent (permanent, stabilized); 70 to 80 percent (bridge, on cost) | 65 to 70 percent (permanent, stabilized); 70 to 80 percent (bridge, on cost) |
+| Maximum LTV | 65 to 75 percent (permanent, stabilized); 65 to 75 percent (bridge, on cost) | 65 to 70 percent (permanent, stabilized); 70 to 80 percent (bridge, on cost) |
 | Minimum DSCR | 1.25x to 1.35x on stabilized NOI; lease-up bridge sized to in-place or underwritten occupancy | 1.25x to 1.30x on in-place rent roll; stressed DSCR at rollover tested separately |
 | Recourse | Non-recourse with standard carve-outs on permanent; recourse possible on construction and small-balance bridge | Non-recourse with standard carve-outs on permanent CMBS and life co; recourse common on bank and debt fund bridge |
 | Term and amortization | 5, 7, 10-year fixed (permanent); 18 to 36-month floating (bridge); 25 to 30-year amortization or interest-only | 5, 7, 10-year fixed (permanent); 12 to 36-month floating (bridge); 25 to 30-year amortization or interest-only |

@@ -2,7 +2,7 @@
 
 > Value-add real estate targets underperforming properties and grows NOI through renovation. Strategy, a worked example, and how bridge lenders size these deals.
 
-Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated July 2026
+Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated November 2026
 
 **Definition:** Value-add is a commercial real estate investment strategy that targets properties with correctable weaknesses, such as below-market rents, deferred maintenance, dated interiors, or inefficient management, and uses capital improvements and operational changes to grow net operating income. Because commercial property is valued as a multiple of NOI, each dollar of durable income growth is worth many dollars of value at sale or refinance. Value-add sits between core-plus and opportunistic on the risk-return spectrum.
 
@@ -16,7 +16,7 @@ How Lenders Use It
 
 ## Value-Add: What the Market Actually Requires
 
-Value-add deals live on transitional financing. Bridge lenders and debt funds are the natural home, sizing loans at 70% to 85% of total project cost with future funding facilities that disburse renovation dollars as work completes, and underwriting to the stabilized picture: a stabilized debt yield, a stabilized DSCR, and a credible exit. Banks finance lighter value-add at lower leverage, usually with recourse and a shorter leash. Agency lenders will not fund heavy rehab but are the classic takeout once a multifamily property stabilizes, which is why the bridge-to-agency path is the most traveled route in the business.
+Value-add deals live on transitional financing. Bridge lenders and debt funds are the natural home, sizing loans at 65% to 75% of total project cost with future funding facilities that disburse renovation dollars as work completes, and underwriting to the stabilized picture: a stabilized debt yield, a stabilized DSCR, and a credible exit. Banks finance lighter value-add at lower leverage, usually with recourse and a shorter leash. Agency lenders will not fund heavy rehab but are the classic takeout once a multifamily property stabilizes, which is why the bridge-to-agency path is the most traveled route in the business.
 
 What lenders actually scrutinize is the delta between in-place and projected rents. Expect the rent comp package to be tested unit by unit against already-renovated properties in the submarket, the renovation budget to be vetted against contractor bids, and the sponsor's track record on similar business plans to matter as much as the numbers. The takeout test is the quiet killer: if projected stabilized NOI cannot refinance the bridge balance at conservative permanent-loan metrics, proceeds get cut regardless of how good the story sounds.
 

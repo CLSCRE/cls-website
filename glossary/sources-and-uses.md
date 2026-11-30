@@ -2,7 +2,7 @@
 
 > A sources and uses statement accounts for every dollar in a deal. Learn what lenders count as equity, what the uses side must include, and why totals match.
 
-Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated July 2026
+Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated November 2026
 
 **Definition:** A sources and uses statement is a two-sided table that accounts for every dollar in a real estate transaction: sources shows where the capital comes from, such as the senior loan, mezzanine debt, preferred equity, and sponsor equity, and uses shows where it goes, including purchase price, closing costs, capital expenditures, reserves, and fees. The two totals must be equal, and the table is a required exhibit in virtually every commercial loan request.
 
@@ -18,7 +18,7 @@ How Lenders Use It
 
 ## Sources and Uses: What the Market Actually Requires
 
-Lenders read the sources and uses table as a solvency proof and an honesty test. The immediate math is loan-to-cost: the senior loan divided by total uses, with most bridge and construction lenders capping somewhere between 60% and 80% depending on asset and business plan. The subtler review is of the equity line. Banks generally require equity to be cash, funded first, before the first loan dollar advances on a construction deal. Land contributed at appraised value rather than actual cost, deferred developer fees counted as equity, and sponsor 'imputed' value are all negotiable at debt funds but haircut or rejected at banks; a capital stack that pencils at one shop fails at another on the same numbers.
+Lenders read the sources and uses table as a solvency proof and an honesty test. The immediate math is loan-to-cost: the senior loan divided by total uses, with most bridge and construction lenders capping somewhere between 60% and 75% depending on asset and business plan. The subtler review is of the equity line. Banks generally require equity to be cash, funded first, before the first loan dollar advances on a construction deal. Land contributed at appraised value rather than actual cost, deferred developer fees counted as equity, and sponsor 'imputed' value are all negotiable at debt funds but haircut or rejected at banks; a capital stack that pencils at one shop fails at another on the same numbers.
 
 The uses side rewards completeness. Credible tables include acquisition or land cost, hard costs with a contingency (5% to 10% is conventional), soft costs, financing fees, carry through the interest reserve, operating shortfall reserves during lease-up, and working capital. The most common borrower mistakes are omitting carry and contingency to make the equity requirement look smaller, double-counting the interest reserve as both a source and a use, and building circular tables where the loan amount depends on total cost while total cost includes fees calculated on the loan amount; underwriters solve that circularity daily and notice when a sponsor could not.
 

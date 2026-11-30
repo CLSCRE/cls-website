@@ -4,7 +4,7 @@
 
 By Trevor Damyan, Commercial Mortgage Broker at Commercial Lending Solutions
 
-**Quick answer:** Two-step bridge-to-permanent and direct permanent represent the two foundational approaches to financing transitional commercial real estate. Bridge to perm acquires the property with bridge debt (90 to 365 day to 36 month term, 70 to 80 percent LTC, floating rate at SOFR + 350 to 700) and refinances into permanent debt (agency, life co, CMBS) at stabilization. Direct permanent skips the bridge step and underwrites the deal as a single permanent loan at acquisition. The choice depends on property condition, occupancy, sponsor profile, and how much value-add the deal contemplates.
+**Quick answer:** Two-step bridge-to-permanent and direct permanent represent the two foundational approaches to financing transitional commercial real estate. Bridge to perm acquires the property with bridge debt (90 to 365 day to 36 month term, 65 to 75 percent LTC, floating rate at SOFR + 350 to 700) and refinances into permanent debt (agency, life co, CMBS) at stabilization. Direct permanent skips the bridge step and underwrites the deal as a single permanent loan at acquisition. The choice depends on property condition, occupancy, sponsor profile, and how much value-add the deal contemplates.
 
 [Get Quotes from Both →](https://clscre.com/apply.html)
 
@@ -16,7 +16,7 @@ Side-by-Side
 | --- | --- | --- |
 | Number of loans | Two (bridge then perm) | One (perm) |
 | Total capital cost (10-year hold) | Higher; bridge premium for 12 to 36 months | Lower; perm pricing throughout |
-| Leverage at acquisition | 70 to 80 percent LTC | 65 to 75 percent LTV (stabilized only) |
+| Leverage at acquisition | 65 to 75 percent LTC | 65 to 75 percent LTV (stabilized only) |
 | Property condition required | Transitional or value-add OK | Stabilized only |
 | Sponsor profile | Wide; bridge debt funds underwrite various profiles | Strong only (agency / life co / CMBS standards) |
 | Bridge cost (transition period) | SOFR + 350 to 700 (8.85 to 11.85 percent all-in) | N/A |
@@ -39,7 +39,7 @@ Bridge to perm wins on transitional and value-add deals where the property is no
 - Value-add or repositioning plan (renovation, rebrand, operational improvements)
 - Sponsor needs CapEx capital embedded in the loan structure
 - Sponsor profile or property characteristics fall outside agency / life co / CMBS standards at acquisition
-- Sponsor wants 70 to 80 percent LTC leverage at acquisition; perm caps at 75 percent LTV stabilized
+- Sponsor wants 65 to 75 percent LTC leverage at acquisition; perm caps at 75 percent LTV stabilized
 - Acquisition with a tight close timeline (bridge lenders close in 10 to 21 days; agency takes 55 to 75)
 
 Direct Permanent Wins When

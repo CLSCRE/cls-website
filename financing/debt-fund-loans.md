@@ -1,6 +1,6 @@
 # Debt Fund & Private Credit: Bridge, Mezzanine & Transitional
 
-> Debt fund loans from $10M: up to 85% LTC and closings in 2-3 weeks. Bridge, mezzanine and preferred equity via 200+ private credit relationships.
+> Debt fund loans from $10M: senior leverage up to 75%, up to 85% of cost combined with mezz or pref, and closings in 2-3 weeks. Bridge, mezzanine and preferred equity via 200+ private credit relationships.
 
 The private credit revolution in commercial real estate has fundamentally reshaped how transitional, value-add, and complex deals get financed. With over $200 billion in CRE assets under management, debt funds have moved from niche alternative to mainstream capital source, and for good reason. When banks pull back, when your deal does not fit the permanent lending box, when you need to close in two weeks instead of two months, debt funds fill the gap with speed, leverage, and structural flexibility that no other capital source can match. Commercial Lending Solutions maintains relationships with over 200 debt fund and private credit platforms, allowing us to match every transitional deal with the fund whose specific mandate aligns with its risk profile.
 
@@ -24,7 +24,7 @@ SOFR + 275-500
 
 LTV / LTC
 
-Up to 80% LTV / 85% LTC
+Up to 75% senior / 85% combined
 
 Closing Speed
 
@@ -43,7 +43,7 @@ Many borrowers default to their existing bank relationship for bridge and transi
 ### Debt Fund Advantages
 
 - **Speed:** 2-4 weeks to close vs. 60-90 days for a bank
-- **Leverage:** Up to 80% LTV / 85% LTC vs. 65-70% for banks
+- **Leverage:** Up to 75% senior, or up to 85% of cost combined with mezz or pref, vs. 65-70% for banks
 - **Certainty:** Single decision-maker vs. bank credit committee
 - **Flexibility:** Interest reserves, future funding, earn-outs
 - **Property types:** Hotels, retail, office, types banks avoid
@@ -177,7 +177,7 @@ Comparison
 
 - **Rate:** SOFR + 275-500 bps
 - **Origination:** 1.00-2.00 points
-- **LTV/LTC:** Up to 80% LTV / 85% LTC
+- **LTV/LTC:** Up to 75% senior; up to 85% of cost combined with mezz or pref
 - **Closing speed:** 2-4 weeks
 - **Recourse:** Non-recourse available at $10M+
 - **Minimum:** $10M
@@ -197,7 +197,7 @@ Comparison
 
 ### How Commercial Lending Solutions Sources from 200+ Debt Funds
 
-The debt fund market is fragmented and heterogeneous. Each of the 200+ funds we work with has a distinct lending mandate defined by multiple parameters: geographic focus (some lend nationwide, others prefer specific regions), property type preference (multifamily-only funds, industrial specialists, all-property-type generalists), deal size sweet spot ($5M-$20M, $15M-$50M, $25M+), leverage tolerance (conservative 65% LTV vs. aggressive 80%+ LTC), and risk appetite (light bridge only vs. heavy value-add and construction).
+The debt fund market is fragmented and heterogeneous. Each of the 200+ funds we work with has a distinct lending mandate defined by multiple parameters: geographic focus (some lend nationwide, others prefer specific regions), property type preference (multifamily-only funds, industrial specialists, all-property-type generalists), deal size sweet spot ($5M-$20M, $15M-$50M, $25M+), leverage tolerance (conservative 65% LTV vs. aggressive 75% LTC), and risk appetite (light bridge only vs. heavy value-add and construction).
 
 When a deal comes in, we match it against our database of active fund mandates to identify the 5-15 funds most likely to offer competitive terms for that specific deal. This matching process is relationship-based: we know which funds are actively deploying (some funds are fully invested and not quoting new deals), which have capacity constraints (a fund nearing the end of its investment period may offer more aggressive terms to deploy remaining capital), and which are adjusting their appetites (a fund that just had a construction loan default may temporarily pause construction lending).
 

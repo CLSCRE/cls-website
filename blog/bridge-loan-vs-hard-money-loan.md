@@ -92,7 +92,7 @@ Hard money underwriting fixates primarily on collateral value and equity cushion
 
 Bridge lenders commonly advance up to 75% of property value or total project cost for value-add deals. These higher LTV ratios mean less equity required from borrowers, making deals more accessible and preserving capital for renovations or other investments.
 
-Hard money lenders typically cap LTV at 50-70%, requiring substantially more borrower equity. This conservative approach protects hard money lenders from loss if they must foreclose and liquidate the property quickly. For a $5 million property acquisition, a bridge loan might require $1 million down (80% LTV), while hard money could demand $1.5-2.5 million equity (50-70% LTV).
+Hard money lenders typically cap LTV at 50-70%, requiring substantially more borrower equity. This conservative approach protects hard money lenders from loss if they must foreclose and liquidate the property quickly. For a $5 million property acquisition, a bridge loan might require $1.25 million down (75% LTV), while hard money could demand $1.5-2.5 million equity (50-70% LTV).
 
 ### Closing Speed Differences
 
@@ -114,13 +114,13 @@ The true cost difference between bridge and hard money extends beyond stated int
 
 **Bridge Loan Terms:**
 
-- Loan Amount: $3.2 million (80% LTV)
+- Loan Amount: $3.0 million (75% LTV)
 - Interest Rate: 9.5%
 - Term: 24 months
-- Origination Fee: 2 points ($64,000)
-- Monthly Interest Payment: $25,333
-- Total Interest (24 months): $608,000
-- All-in Cost: $672,000
+- Origination Fee: 2 points ($60,000)
+- Monthly Interest Payment: $23,750
+- Total Interest (24 months): $570,000
+- All-in Cost: $630,000
 
 **Hard Money Terms:**
 
@@ -132,7 +132,7 @@ The true cost difference between bridge and hard money extends beyond stated int
 - Total Interest (12 months): $336,000
 - All-in Cost: $432,000
 
-At first glance, hard money appears cheaper over 12 months ($432,000 vs. $672,000 for 24 months of bridge financing). However, this comparison misleads because:
+At first glance, hard money appears cheaper over 12 months ($432,000 vs. $630,000 for 24 months of bridge financing). However, this comparison misleads because:
 
 - Bridge financing requires $800,000 equity while hard money demands $1.6 millionâ€”double the capital commitment
 - The $800,000 equity differential could earn returns elsewhere, representing significant opportunity cost

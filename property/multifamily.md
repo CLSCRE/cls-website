@@ -141,7 +141,7 @@ Multifamily loan rates range from 5.91% to 8.16% depending on the lender type an
 
 Yes. Manufactured housing communities (mobile home parks) qualify for competitive financing from agency lenders, banks, and life insurance companies. Fannie Mae and Freddie Mac both have dedicated manufactured housing programs with favorable terms.
 
-Multifamily LTV ratios range from 65% to 80%, depending on the lender type. Agency programs can offer up to 80% LTV, while banks and life companies typically cap at 70-75%. Bridge loans for value-add multifamily may go up to 75-80% of as-is value.
+Multifamily LTV ratios range from 65% to 80%, depending on the lender type. Agency programs can offer up to 80% LTV, while banks and life companies typically cap at 70-75%. Bridge loans for value-add multifamily may go up to 75% of as-is value.
 
 Agency financing (Fannie Mae, Freddie Mac) requires a stabilized property with minimum 90% occupancy, a debt service coverage ratio (DSCR) of 1.20x-1.25x minimum, a borrower with multifamily experience and strong net worth, and a property in good physical condition.
 

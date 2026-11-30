@@ -4,7 +4,7 @@
 
 Calculate your Loan-to-Value ratio and see how your leverage compares to typical lender maximums. Lower LTV means better rates and more financing options.
 
-**Quick answer:** Loan-to-value is the loan amount divided by the property value. A $6,500,000 loan on a $10,000,000 property is 65% LTV. Life insurance companies typically max at 60 to 65%, while bridge and debt fund lenders range from 65 to 80% depending on the business plan.
+**Quick answer:** Loan-to-value is the loan amount divided by the property value. A $6,500,000 loan on a $10,000,000 property is 65% LTV. Life insurance companies typically max at 60 to 65%, while bridge and debt fund lenders range from 65 to 75% depending on the business plan.
 
 ## Calculate Your LTV
 

@@ -28,7 +28,7 @@ These rates represent a meaningful improvement from the 2024 peak, when bridge l
 
 Bridge lenders evaluate several factors when pricing a loan. Understanding these variables helps you position your deal for the best terms:
 
-**Loan-to-Value (LTV) and Loan-to-Cost (LTC):** Most bridge lenders will go to 70-80% of purchase price and up to 85-90% of total cost (including renovation budget). Higher leverage generally means a higher rate. Staying under 75% LTV can save you 50-100+ basis points.
+**Loan-to-Value (LTV) and Loan-to-Cost (LTC):** Most bridge lenders will go up to 75% of the purchase price, or up to 75% of total cost (including renovation budget). Higher leverage generally means a higher rate. Staying under 75% LTV can save you 50-100+ basis points.
 
 **Property Type:** Multifamily bridge loans price the tightest because of the clear exit into agency permanent financing. Industrial and well-located retail are next. Office bridge loans carry the widest spreads in 2026 due to sector headwinds.
 
@@ -68,7 +68,7 @@ To appreciate where we are today, it helps to look at the trajectory:
 
 Based on hundreds of bridge loan placements at CLS CRE, here are the most effective strategies for securing the best rate:
 
-**Bring more equity.** Dropping from 80% to 70% LTV can save 75-150 basis points in spread. If you have the capital, lower leverage is the single most effective rate reduction tool.
+**Bring more equity.** Dropping from 75% to 65% LTV can save 75-150 basis points in spread. If you have the capital, lower leverage is the single most effective rate reduction tool.
 
 **Use a broker with deep lender relationships.** Bridge lending is relationship-driven. The difference between a lender's standard pricing and their best pricing often comes down to the broker relationship and volume history. At CLS CRE, our established relationships across 100+ bridge lenders allow us to negotiate pricing that individual borrowers cannot access directly.
 
@@ -128,7 +128,7 @@ Commercial bridge loan rates in 2026 range from 8.00% to 11.00%, depending on le
 
 A light bridge loan is for stabilized or near-stabilized assets requiring minor repositioning, with rates of 8.00%-9.00%. A heavy bridge loan finances significant renovations or lease-up from high vacancy, with rates of 10.00%-11.00%+ and typically more conservative leverage.
 
-Most bridge lenders will go to 70-80% of purchase price and up to 85-90% of total project cost including the renovation budget. Lower leverage (under 75% LTV) typically results in significantly better rates.
+Most bridge lenders will go up to 75% of the purchase price, or up to 75% of total project cost including the renovation budget. Lower leverage (under 75% LTV) typically results in significantly better rates.
 
 Most bridge loans have an initial term of 24 months with one or two 6-month extension options, bringing the maximum term to 36 months. Extensions usually require a fee and may have performance milestones.
 

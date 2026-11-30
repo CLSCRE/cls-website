@@ -56,10 +56,10 @@ SFR financing has bifurcated by portfolio size and sponsor profile. Smaller SFR 
 | Specialty SFR debt fund | 7.50 to 9.50 percent (5 to 7 year fixed) | 70 to 75 percent | Mid-market portfolios 50 to 500 homes, both stabilized and value-add |
 | SFR securitization | 6.25 to 7.50 percent (5 year typical) | 70 to 75 percent | Large institutional portfolios 500+ homes with strong sponsor |
 | Bank balance sheet (SFR) | 7.00 to 8.50 percent | 65 to 75 percent | Smaller portfolios 10 to 100 homes with depository relationship |
-| Bridge debt fund (SFR aggregation) | 9.00 to 12.00 percent | 70 to 80 percent LTC | Aggregation strategies, value-add, BRRR portfolios in build-up phase |
+| Bridge debt fund (SFR aggregation) | 9.00 to 12.00 percent | 65 to 75 percent LTC | Aggregation strategies, value-add, BRRR portfolios in build-up phase |
 | DSCR loan (single asset) | 7.50 to 9.50 percent | 75 to 80 percent | Individual SFR or small bundle ($100K to $2M per asset) |
 
-Pricing is indicative and reflects active CLS CRE quote pipeline as of April 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
+Pricing is indicative and reflects active CLS CRE quote pipeline as of November 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
 
 Deal Profile
 
@@ -135,7 +135,7 @@ Bank balance sheet financing typically targets 10 to 100 home portfolios. Specia
 
 Most SFR lenders limit portfolio concentration in any single MSA to 25 to 40 percent of total portfolio value, with hurricane and flood exposure markets sometimes capped lower. Diversified portfolios across 3 to 5 MSAs command better lender terms and lower concentration risk.
 
-Yes. Bridge debt funds and specialty SFR debt funds finance value-add SFR aggregation strategies at 70 to 80 percent LTC during the build-up and renovation phase, with refinance into agency or securitization at portfolio stabilization.
+Yes. Bridge debt funds and specialty SFR debt funds finance value-add SFR aggregation strategies at 65 to 75 percent LTC during the build-up and renovation phase, with refinance into agency or securitization at portfolio stabilization.
 
 Invitation Homes (publicly traded), AMH (American Homes 4 Rent, publicly traded), Tricon Residential (publicly traded), Pretium, AHV, Sylvan Road Capital, Roofstock SFR, and a long list of mid-market institutional operators. The asset class is consolidated at the top with significant fragmentation in the mid-market.
 

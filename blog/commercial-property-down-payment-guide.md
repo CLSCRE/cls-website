@@ -30,8 +30,8 @@ The single biggest factor determining your down payment is the type of financing
 | Agency multifamily (Fannie Mae / Freddie Mac) | 20-25% | Up to 80% LTV | Stabilized 5+ unit multifamily only, roughly 90% occupancy for 90 days; the 1.25x minimum DSCR usually governs the real loan amount |
 | CMBS | 25-35% | 65-75% LTV | Non-recourse; debt yield floors of 8-10% often size the loan below the LTV cap; larger minimum loan sizes |
 | Life insurance company | 30-45% | 55-70% LTV | Reserved for high-quality assets and sponsors; the lowest long-term fixed rates in exchange for conservative leverage |
-| Bridge | 20-30% of purchase price | 75-80% LTV; 85-90% of total cost | Sized to the business plan; renovation dollars inside the loan reduce out-of-pocket equity |
-| Construction | 20-35% of project cost | 65-80% loan-to-cost | Sized to loan-to-cost, not value; sponsor experience and pre-leasing drive leverage; HUD-insured multifamily programs can go higher |
+| Bridge | 25-35% of purchase price | Up to 75% LTV; up to 75% of total cost | Sized to the business plan; renovation dollars inside the loan reduce out-of-pocket equity |
+| Construction | 25-35% of project cost | 65-75% loan-to-cost | Sized to loan-to-cost, not value; sponsor experience and pre-leasing drive leverage; HUD-insured multifamily programs can go higher |
 | USDA B&I | 20-25% | Up to 80% LTV | Rural markets, generally population under 50,000; for-profit businesses; a guarantee fee applies |
 | DSCR | 20-25% | 75-80% LTV | Qualifies on property cash flow, not personal income; credit score and coverage ratio set the leverage tier |
 
@@ -62,11 +62,11 @@ Traditional bank financing for commercial real estate typically requires 20-30% 
 
 On a **$1 million property**, conventional bank financing typically requires **$200,000 to $300,000 down**.
 
-## Bridge Loans: 20-30% Down
+## Bridge Loans: 25-35% Down
 
-Bridge loans for transitional or value-add properties generally require 20-30% equity of the purchase price, though many bridge lenders will finance up to 85-90% of the total project cost (purchase price plus renovation budget). This means your out-of-pocket equity may be lower than the headline LTV suggests, because the lender is advancing renovation capital that offsets your total cash investment.
+Bridge loans for transitional or value-add properties generally require 25-35% equity of the purchase price, because senior bridge lenders cap leverage at 75% of value or 75% of total project cost (purchase price plus renovation budget). The renovation budget can sit inside the loan, so the lender funds improvements as the work is completed instead of you paying for them up front.
 
-On a **$1 million acquisition** with a $200,000 renovation budget, a bridge lender at 80% of purchase price and 100% of renovation would provide an $800,000 first mortgage plus $200,000 in renovation draws. Your equity: **$200,000**, or approximately 17% of total project cost.
+On a **$1 million acquisition** with a $200,000 renovation budget, a bridge lender at 75% of total project cost would provide up to $900,000: for example, a $700,000 first mortgage plus $200,000 in renovation draws. Your equity: **$300,000**, or 25% of total project cost, with the full renovation funded by the lender.
 
 ## CMBS Loans: 25-35% Down
 
@@ -145,7 +145,7 @@ Here is what your out-of-pocket investment looks like on a $1 million commercial
 - **Conventional Bank (owner-occupied):** $250,000 down + approximately $20,000 closing costs = **$270,000 total cash needed**
 - **Conventional Bank (investment):** $300,000 down + approximately $20,000 closing costs = **$320,000 total cash needed**
 - **Agency Multifamily (Fannie Mae/Freddie Mac):** $200,000 down at the full 80% LTV + approximately $20,000 closing costs = **$220,000 total cash needed**, though DSCR sizing at 2026 rates frequently pushes the real figure to $300,000-$340,000 on low cap rate deals
-- **Bridge Loan (value-add):** $200,000 down + approximately $25,000 closing costs = **$225,000 total cash needed**
+- **Bridge Loan (value-add):** $250,000 down + approximately $25,000 closing costs = **$275,000 total cash needed**
 - **DSCR Loan (investment):** $250,000 down + approximately $18,000 closing costs = **$268,000 total cash needed**
 
 The difference between the lowest and highest down payment scenario is $205,000, more than enough to fund a significant renovation, cover operating reserves, or make a down payment on a second property.

@@ -1023,7 +1023,7 @@
       {
         "source": "Bridge debt fund (cold storage)",
         "cost": "SOFR + 425 to 700 (8.85 to 11.35%)",
-        "size": "$5M / 75 to 80% LTC",
+        "size": "$5M / 70 to 75% LTC",
         "notes": "Higher leverage; non-recourse; lease-up reserve"
       },
       {
@@ -1363,7 +1363,7 @@
       {
         "source": "Bridge debt fund (senior care)",
         "cost": "9.50 to 13.00%",
-        "size": "$7M / 70 to 80% LTC",
+        "size": "$7M / 65 to 75% LTC",
         "notes": "Acquisition + turnaround or value-add"
       }
     ],
@@ -1820,7 +1820,7 @@
       {
         "source": "Bridge debt fund (hotel)",
         "cost": "9.50 to 13.00%",
-        "size": "$7M / 70 to 80% LTC",
+        "size": "$7M / 65 to 75% LTC",
         "notes": "Acquisition + value-add"
       }
     ],
@@ -2603,7 +2603,7 @@
       {
         "source": "Bridge debt fund",
         "cost": "9.00 to 11.50%",
-        "size": "$3M / 70 to 80% LTC",
+        "size": "$3M / 65 to 75% LTC",
         "notes": "Lease-up or value-add"
       }
     ],
@@ -4736,7 +4736,7 @@
       {
         "source": "Debt fund or alternative lender",
         "cost": "7.00 to 8.50 percent, floating prime-based or fixed with higher basis",
-        "size": "$3M / 70 to 80 percent LTV",
+        "size": "$3M / 65 to 75 percent LTV",
         "notes": "Recourse, shorter amortization (15 to 20 years), bridge or construction-to-perm scenarios, reserve requirements and higher fees, faster deployment for time-sensitive deals"
       }
     ],
@@ -6418,7 +6418,7 @@
       {
         "source": "Debt fund or alternative lender",
         "cost": "6.25 to 7.00 percent, floating or 5 to 7-year fixed",
-        "size": "$15M at 70 to 80 percent LTV",
+        "size": "$15M at 65 to 75 percent LTV",
         "notes": "Bridge or bridge-to-perm for value-add scenarios or those with near-term lease-up. Non-recourse or limited recourse. Faster closing, higher rate floor for repositioning risk."
       }
     ],
@@ -15976,7 +15976,7 @@
       {
         "source": "Multifamily-focused debt fund",
         "cost": "6.25 to 7.00 percent (higher rate reflects senior leverage and shorter hold)",
-        "size": "$5M to $8M supplemental / Bridge execution at 85 to 90 percent total LTV",
+        "size": "$5M to $8M supplemental / Bridge execution up to 75 percent LTV",
         "notes": "Non-recourse options available. Shorter 3 to 5 year terms with yield focus. Used to bridge gap between agency cap and sponsor equity. Faster execution (30 to 60 days). Common for opportunistic or lightly underwritten scenarios."
       }
     ],
@@ -15989,7 +15989,7 @@
       },
       {
         "q": "How much leverage can I achieve on a Los Angeles multifamily refinance at this size?",
-        "a": "Agency DUS caps out around 75 percent LTV for stabilized assets with strong sponsorship and NOI history. Banks will go to 70 percent LTV on balance sheet execution. Life companies typically max at 65 percent. Supplemental debt funds can lift total leverage to 85 to 90 percent, but at higher cost and shorter terms."
+        "a": "Agency DUS caps out around 75 percent LTV for stabilized assets with strong sponsorship and NOI history. Banks will go to 70 percent LTV on balance sheet execution. Life companies typically max at 65 percent. Supplemental debt can lift combined leverage toward 85 percent, but at higher cost and shorter terms."
       },
       {
         "q": "Why would a sponsor choose a life company over agency for a $25M loan?",
@@ -16583,7 +16583,7 @@
         "source": "Regional bank (balance sheet, construction-to-perm, or bridge interim)",
         "cost": "SOFR plus 300 to 350 basis points, or fixed 6.75 to 7.25 percent",
         "size": "$1.5 to $2.0 million on interim construction or value-add",
-        "notes": "Preferred for active value-add plays with near-term refinance; flexible leverage to 80 percent LTC during construction"
+        "notes": "Preferred for active value-add plays with near-term refinance; flexible leverage to 75 percent LTC during construction"
       }
     ],
     "sponsor_profile": "The typical $3 million Charlotte multifamily buyer is a mid-market sponsor with $25 to $100 million of AUM, 8 to 15 years of multifamily experience, and a track record of 3 to 8 closed acquisitions. Many are local or regional operators based in the Carolinas who understand the Charlotte submarket dynamics, rent growth catalysts, and tenant profile intuitively. Motivations are mixed: some are acquisition-focused on stabilized assets for a 5 to 7 year hold, while others are value-add operators seeking under-managed properties with 50 to 150 basis point rent upside.",
@@ -18003,7 +18003,7 @@
       {
         "source": "Bridge or interim (if value-add or lease-up)",
         "cost": "7.50 to 9.00 percent interest-only, floating or fixed",
-        "size": "$8M to $12M for bridge; 75 to 85 percent LTC on as-is basis",
+        "size": "$8M to $12M for bridge; 65 to 75 percent LTC on as-is basis",
         "notes": "Used only for active value-add repositioning; 12 to 24 month term typical; convert to agency or life company permanent upon stabilization; common for rent roll or operational improvement plays in Houston"
       }
     ],
@@ -20519,7 +20519,7 @@
       {
         "source": "Debt fund or specialty lender",
         "cost": "6.50 to 7.50 percent, mixed fixed and floating",
-        "size": "$8 to $14M / 70 to 80 percent LTV typical",
+        "size": "$8 to $14M / 65 to 75 percent LTV typical",
         "notes": "Used for bridge or higher leverage scenarios; faster deployment; shorter terms (3 to 5 years); typically includes prepayment penalties or yield maintenance"
       }
     ],
@@ -21131,7 +21131,7 @@
       {
         "source": "Debt fund / alternative lender",
         "cost": "6.25 to 7.00 percent, 5 to 7 year term",
-        "size": "$10M to $25M, flexible LTV up to 80 percent",
+        "size": "$10M to $25M, flexible LTV up to 75 percent",
         "notes": "Bridge or transitional funding for sponsors with timeline pressure or non-traditional underwriting; higher cost offset by speed and flexibility; recourse typical; 30 to 45 day close achievable"
       }
     ],

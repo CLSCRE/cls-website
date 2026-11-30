@@ -56,10 +56,10 @@ Auto dealership real estate financing is dominated by specialty dealer real esta
 | OEM-affiliated lender program |  | Varies | Branded operators with strong OEM relationships |
 | SBA 504 (owner-operator) |  | 80 percent (special-purpose 20% down) | Owner-operator $5M to $20M total project |
 | Conventional bank balance sheet |  | 65 to 70 percent | Established multi-rooftop dealers with depository relationship |
-| Bridge debt fund |  | 70 to 80 percent LTC | Acquisition + image program upgrade or relocation |
+| Bridge debt fund |  | 65 to 75 percent LTC | Acquisition + image program upgrade or relocation |
 | CMBS conduit |  | 60 to 70 percent | Stabilized larger dealership real estate $15M+ |
 
-Pricing is indicative and reflects active CLS CRE quote pipeline as of April 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
+Pricing is indicative and reflects active CLS CRE quote pipeline as of November 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
 
 Deal Profile
 

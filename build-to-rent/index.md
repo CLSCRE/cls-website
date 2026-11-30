@@ -4,7 +4,7 @@
 
 Ground-up BTR communities, SFR portfolio blanket loans, lease-up bridge financing, and scattered-site rental facilities. Construction lenders, debt funds, and agency execution. Lender fit depends on community size, site configuration, sponsor track record, and target exit. We place each deal with the capital source that actually understands horizontal residential.
 
-**Quick answer:** Commercial Lending Solutions arranges build-to-rent and single-family rental financing, including ground-up BTR construction loans, SFR portfolio blanket loans, lease-up bridge loans, and scattered-site facilities. BTR construction loans run 18 to 36 months at a 7% to 11% rate range with up to 80% LTC. SFR portfolio loans start at 10+ homes with a 6% to 9% rate range. Scattered-site blanket facilities cover 30 to 300 homes. Relationships span 1,000+ lenders.
+**Quick answer:** Commercial Lending Solutions arranges build-to-rent and single-family rental financing, including ground-up BTR construction loans, SFR portfolio blanket loans, lease-up bridge loans, and scattered-site facilities. BTR construction loans run 18 to 36 months at a 7% to 11% rate range with up to 75% LTC. SFR portfolio loans start at 10+ homes with a 6% to 9% rate range. Scattered-site blanket facilities cover 30 to 300 homes. Relationships span 1,000+ lenders.
 
 [Submit Your Deal →](https://clscre.com/apply.html) [Call 310.758.4042 →](tel:+13107584042)
 
@@ -40,7 +40,7 @@ Loan Term18 to 36 months
 
 Rate Range7% to 11%
 
-Max LTCUp to 80%
+Max LTCUp to 75%
 
 Buy and Hold
 
@@ -242,7 +242,7 @@ There are two primary capital structures dominating the BTR financing market tod
 
 **Bank construction programs** are available from regional and national banks with dedicated BTR lending desks. These programs typically offer 70 to 80 percent loan-to-cost, pricing in the 7 to 10 percent range, with terms of 18 to 24 months. Recourse is generally required, and lenders expect phased draw schedules tied to construction milestones rather than calendar dates. These programs work best for well-capitalized sponsors who can absorb recourse and prefer the lower cost of capital.
 
-**Debt funds** step in where banks stop. For sponsors seeking higher leverage, non-recourse execution, or more complex deal structures, private debt funds offer 75 to 85 percent loan-to-cost at 8 to 11 percent with terms extending to 24 to 36 months. The flexibility of the debt fund market makes it the preferred route for first-time BTR developers, joint ventures with complex ownership structures, and projects in secondary markets where bank appetite is thinner.
+**Debt funds** step in where banks stop. For sponsors seeking higher leverage, non-recourse execution, or more complex deal structures, private debt funds offer up to 75 percent loan-to-cost at 8 to 11 percent with terms extending to 24 to 36 months. The flexibility of the debt fund market makes it the preferred route for first-time BTR developers, joint ventures with complex ownership structures, and projects in secondary markets where bank appetite is thinner.
 
 At stabilization, the permanent financing path through agency lending requires 93 percent occupancy held for 90 days. Scattered-site SFR portfolios stabilize into blanket mortgages from portfolio lenders at 65 to 75 percent loan-to-value, available in both SOFR-based floating rate and fixed-rate structures with 5 to 10 year terms.
 

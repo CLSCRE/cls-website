@@ -53,7 +53,7 @@ As of Q1 2026, [construction loan](https://clscre.com/financing/construction-loa
 
 **Tier 1 â€” National and Regional Banks:** The most competitive rates (7.00-8.50%) but also the most conservative underwriting. Banks typically require experienced developers with 3+ comparable projects completed, strong personal financial statements, and 35-40% equity.
 
-**Tier 2 â€” Debt Funds and Non-Bank Lenders:** More flexible on borrower experience and project risk profile, with rates of 9.00-11.00% and LTC up to 75-80%. These lenders fill the gap for developers who don't meet bank thresholds.
+**Tier 2 â€” Debt Funds and Non-Bank Lenders:** More flexible on borrower experience and project risk profile, with rates of 9.00-11.00% and LTC up to 75%. These lenders fill the gap for developers who don't meet bank thresholds.
 
 **Tier 3 â€” Private and Hard Money Lenders:** Fastest execution (close in 2-4 weeks) but most expensive at 11.00-14.00%. Appropriate for developers needing to close on land quickly or projects with significant entitlement risk.
 

@@ -132,7 +132,7 @@ Short-term financing for warehouse, distribution, flex, manufacturing, and last-
 
 Industrial bridge loans price at SOFR plus 225 to 450 basis points, with floors common, interest-only, with leverage up to 75% of cost and loan sizes from $2 million to $75 million and above. Capital comes from debt funds, bridge platforms, banks, life companies, and CMBS conduits. Commercial Lending Solutions arranges these loans and matches each deal to the lenders active in that submarket.
 
-Industrial bridge leverage tops out around 75% of cost versus 80% for apartments because industrial cash flow is tenant-concentrated. A single vacancy in a 200,000 square foot box takes income to zero, while an apartment property loses one unit of many. Lenders size to that binary risk and to re-tenanting time in the submarket.
+Senior bridge leverage tops out around 75% of cost for industrial and apartments alike, and industrial loans often size below that cap because industrial cash flow is tenant-concentrated. A single vacancy in a 200,000 square foot box takes income to zero, while an apartment property loses one unit of many. Lenders size to that binary risk and to re-tenanting time in the submarket.
 
 Fourteen to thirty days is typical from a complete package, and we have closed within five days. Environmental diligence is the usual constraint: former manufacturing, auto, dry cleaning, or fuel storage uses often trigger a Phase II, which adds two to four weeks and can change loan sizing. Ordering the Phase I the day the contract is signed protects the timeline.
 

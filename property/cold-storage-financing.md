@@ -55,11 +55,11 @@ Cold storage financing draws from specialty industrial lender programs at life c
 | Life insurance company |  | 60 to 65 percent | Stabilized trophy cold storage $20M+ with strong sponsor |
 | CMBS conduit |  | 65 to 70 percent | Stabilized cold storage $10M+ with deep CMBS pool dynamics |
 | Specialty industrial bank |  | 65 to 75 percent | Multi-location operators $5M to $30M |
-| Bridge debt fund (cold storage) |  | 70 to 80 percent LTC | Construction, lease-up, value-add |
+| Bridge debt fund (cold storage) |  | 65 to 75 percent LTC | Construction, lease-up, value-add |
 | SBA 504 (owner-user) |  | 80 percent (special-purpose 20% down) | Owner-user cold storage processors and distributors |
 | Sale-leaseback (Lineage, Americold) |  | 100 percent | Vertically integrated food processors freeing up capital |
 
-Pricing is indicative and reflects active CLS CRE quote pipeline as of April 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
+Pricing is indicative and reflects active CLS CRE quote pipeline as of November 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
 
 Deal Profile
 

@@ -133,7 +133,7 @@ Commercial loan qualification is based on five factors: (1) property cash flow a
 
 Most commercial lenders require a minimum personal credit score of 660-680, with 700+ preferred for the most competitive terms. However, commercial loans weight the property's income-producing ability more heavily than personal credit, so a strong DSCR can sometimes offset a lower credit score with certain lenders.
 
-Down payment requirements vary by loan type: multifamily agency loans allow up to 80% LTV (20% down), conventional bank loans require 25-35%, SBA programs require 10-15%, and bridge loans can go to 75-80% LTV for acquisitions. The required equity is determined by the LTV cap and the appraised value.
+Down payment requirements vary by loan type: multifamily agency loans allow up to 80% LTV (20% down), conventional bank loans require 25-35%, SBA programs require 10-15%, and bridge loans can go up to 75% LTV for acquisitions. The required equity is determined by the LTV cap and the appraised value.
 
 First-time commercial investors face more scrutiny but are not automatically disqualified. Strategies to improve qualification include: partnering with an experienced co-sponsor, hiring a professional property management company, starting with a smaller or simpler asset, or using SBA financing (which is more accessible for first-time owner-operators).
 

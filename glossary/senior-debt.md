@@ -2,7 +2,7 @@
 
 > Senior debt is the first mortgage in a CRE capital stack, with first claim on cash flow and sale proceeds. Leverage ranges and pricing by lender type inside.
 
-Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated July 2026
+Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated November 2026
 
 **Definition:** Senior debt is the first-priority loan in a commercial real estate capital stack, secured by a first mortgage or deed of trust on the property itself. It holds the first claim on operating cash flow and on sale or refinance proceeds, ahead of mezzanine debt, preferred equity, and common equity. Because it is the last dollar at risk, senior debt carries the lowest cost of capital in the stack and typically funds 50 to 80 percent of a property's value or cost, depending on capital source.
 
@@ -16,7 +16,7 @@ How Lenders Use It
 
 ## Senior Debt: What the Market Actually Requires
 
-Senior lenders segment cleanly by asset profile and borrower priorities. Life insurance companies offer the sharpest pricing on stabilized, institutional-quality assets but hold leverage to 50 to 65 percent and cherry-pick property quality. Banks lend 60 to 70 percent, usually with some recourse and a deposit relationship expectation, and dominate construction lending. CMBS conduits reach 70 to 75 percent non-recourse on stabilized cash flow but bring servicing rigidity. Agency lenders own stabilized multifamily up to roughly 80 percent. Debt funds stretch to 75 or 80 percent of cost on transitional deals, priced accordingly.
+Senior lenders segment cleanly by asset profile and borrower priorities. Life insurance companies offer the sharpest pricing on stabilized, institutional-quality assets but hold leverage to 50 to 65 percent and cherry-pick property quality. Banks lend 60 to 70 percent, usually with some recourse and a deposit relationship expectation, and dominate construction lending. CMBS conduits reach 70 to 75 percent non-recourse on stabilized cash flow but bring servicing rigidity. Agency lenders own stabilized multifamily up to roughly 80 percent. Debt funds stretch to 75 percent of cost on transitional deals, priced accordingly.
 
 Because the senior loan is the largest and cheapest piece of the stack, its terms ripple through everything above it. The senior lender decides whether mezzanine debt or preferred equity is even permitted behind it, sets the cash management triggers that can trap distributions, and controls the covenant package. A senior loan 25 basis points cheaper but with a hair-trigger cash sweep can cost a sponsor far more than the rate savings when distributions stop during one soft quarter.
 
@@ -36,7 +36,7 @@ FAQ
 
 Senior debt is secured by a first mortgage or deed of trust on the real estate itself and is repaid first from cash flow and sale proceeds. Mezzanine debt sits behind it, secured by a pledge of the equity interests in the property-owning entity rather than by the property. On default, the senior lender forecloses on the real estate, while a mezzanine lender forecloses on ownership of the borrower entity under the UCC and takes the property subject to the senior loan remaining in place.
 
-It depends on capital source and asset profile. Life companies typically cap at 50 to 65 percent of value, banks at 60 to 70 percent, CMBS at 70 to 75 percent, and agency multifamily programs around 80 percent. Debt funds stretch to 75 or 80 percent of cost on transitional business plans. In practice the loan sizes to the tightest of three constraints, LTV, minimum DSCR, and minimum debt yield, and on low-cap-rate assets the income tests usually bind before leverage does.
+It depends on capital source and asset profile. Life companies typically cap at 50 to 65 percent of value, banks at 60 to 70 percent, CMBS at 70 to 75 percent, and agency multifamily programs around 80 percent. Debt funds stretch to 75 percent of cost on transitional business plans. In practice the loan sizes to the tightest of three constraints, LTV, minimum DSCR, and minimum debt yield, and on low-cap-rate assets the income tests usually bind before leverage does.
 
 ﻿
 

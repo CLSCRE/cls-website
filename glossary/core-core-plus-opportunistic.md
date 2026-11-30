@@ -2,7 +2,7 @@
 
 > Core, core-plus, value-add and opportunistic define CRE's risk-return spectrum. Return targets, leverage norms, and the natural lender universe for each one.
 
-Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated July 2026
+Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated November 2026
 
 **Definition:** Core, core-plus, value-add, and opportunistic are the four standard risk-return profiles used to classify commercial real estate investment strategies. Core means stabilized, well-located assets held with low leverage for durable income. Core-plus adds modest leasing or operational upside. Value-add involves meaningful renovation or repositioning to grow NOI. Opportunistic covers ground-up development, distressed assets, and major repositioning, carrying the highest leverage, execution risk, and return targets. Each profile maps to a different capital stack and lender universe.
 
@@ -16,7 +16,7 @@ How Lenders Use It
 
 ## Core to Opportunistic: What the Market Actually Requires
 
-The conventional mapping runs roughly as follows: core targets net IRRs in the high single digits with leverage of 40% to 60%; core-plus targets around 10% to 13% with leverage up to 65%; value-add targets the mid-teens at 70% to 85% of cost; and opportunistic strategies underwrite 18% and higher with the most structural leverage and the least in-place income. The labels are shorthand for how much of the return comes from durable income versus execution: core is nearly all income, opportunistic is nearly all business plan.
+The conventional mapping runs roughly as follows: core targets net IRRs in the high single digits with leverage of 40% to 60%; core-plus targets around 10% to 13% with leverage up to 65%; value-add targets the mid-teens at 65% to 75% of cost; and opportunistic strategies underwrite 18% and higher with the most structural leverage and the least in-place income. The labels are shorthand for how much of the return comes from durable income versus execution: core is nearly all income, opportunistic is nearly all business plan.
 
 Each profile has a natural lender universe. Life insurance companies dominate core and core-plus, trading lower leverage for long fixed terms on the best assets. CMBS competes for stabilized core and core-plus deals where maximum fixed-rate proceeds and non-recourse execution matter most. Agency lenders span core through moderate value-add for multifamily. Banks are the workhorses of core-plus and lighter value-add, typically with recourse. Debt funds and bridge lenders own the value-add and opportunistic space, pricing execution risk into floating-rate loans, while ground-up construction splits between banks (lower leverage, recourse) and debt funds (higher leverage, non-recourse at a price).
 
@@ -36,7 +36,7 @@ FAQ
 
 Core assets are stabilized, well-located properties with credit tenancy or deep rental demand, bought for durable income at low leverage, typically 40% to 60%, with return targets in the high single digits. Core-plus assets are fundamentally similar but carry a modest fixable issue: some near-term lease rollover, light deferred maintenance, or slightly below-market rents. Core-plus buyers accept a bit more leverage and execution work in exchange for targets of roughly 10% to 13%, and both profiles finance most naturally with life companies, CMBS, agency debt, or banks.
 
-As structural conventions: core deals finance at 40% to 60% LTV, most often with life companies or CMBS on long fixed rates. Core-plus stretches toward 65% with banks, agency lenders, and CMBS. Value-add deals are sized on cost rather than value, with bridge lenders and debt funds funding 70% to 85% of total project cost including renovation budgets. Opportunistic and ground-up construction typically sees 60% to 75% of cost from banks with recourse, or higher from debt funds, with mezzanine or preferred equity layered to push the stack further.
+As structural conventions: core deals finance at 40% to 60% LTV, most often with life companies or CMBS on long fixed rates. Core-plus stretches toward 65% with banks, agency lenders, and CMBS. Value-add deals are sized on cost rather than value, with bridge lenders and debt funds funding 65% to 75% of total project cost including renovation budgets. Opportunistic and ground-up construction typically sees 60% to 75% of cost from banks with recourse, or higher from debt funds, with mezzanine or preferred equity layered to push the stack further.
 
 ﻿
 

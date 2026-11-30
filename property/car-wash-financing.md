@@ -56,10 +56,10 @@ Car wash financing operates across multiple capital channels reflecting the bifu
 | SBA 7(a) | Prime + 2.50 to 3.00% (10.00 to 10.50%) | 85 to 90 percent | Acquisitions, equipment, working capital up to $5M |
 | Specialty car wash bank | 7.50 to 9.00 percent | 70 to 80 percent | Multi-location operators $5M to $25M |
 | Conventional bank balance sheet | 7.50 to 9.00 percent | 65 to 75 percent | Established multi-location with depository relationship |
-| Private credit / debt fund | 9.00 to 13.00 percent | 70 to 80 percent LTC | Roll-ups, ground-up development at higher leverage, $10M+ |
+| Private credit / debt fund | 9.00 to 13.00 percent | 65 to 75 percent LTC | Roll-ups, ground-up development at higher leverage, $10M+ |
 | CMBS conduit | 8.00 to 9.50 percent | 60 to 70 percent | Stabilized portfolios $20M+ with strong sponsor |
 
-Pricing is indicative and reflects active CLS CRE quote pipeline as of April 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
+Pricing is indicative and reflects active CLS CRE quote pipeline as of November 2026. Actual pricing depends on property condition, sponsor profile, deal size, and market dynamics.
 
 Deal Profile
 
@@ -138,7 +138,7 @@ Membership MRR is the primary cash flow driver for express tunnel facilities. Le
 
 Lenders typically require capital expenditure reserves of $0.20 to $0.40 per car wash to fund tunnel equipment, PLC, vacuum, and water reclamation system replacement on 7 to 12 year cycles. Reserves are escrowed monthly and released against approved capital expenditure invoices.
 
-Yes. Private credit and bridge debt fund lenders are active in car wash construction at higher leverage (up to 80 percent LTC) for sponsors who do not fit SBA 504 special-purpose constraints or who need faster execution. Pricing is materially higher than SBA but the leverage and speed can justify the cost.
+Yes. Private credit and bridge debt fund lenders are active in car wash construction at higher leverage (up to 75 percent LTC) for sponsors who do not fit SBA 504 special-purpose constraints or who need faster execution. Pricing is materially higher than SBA but the leverage and speed can justify the cost.
 
 Stormwater discharge, water reclamation, soap and chemical handling, and sanitary sewer connection are the primary environmental considerations. EPA stormwater compliance is mandatory and audited. Phase I ESA is standard; Phase II is sometimes required on older sites or sites with prior automotive use history.
 

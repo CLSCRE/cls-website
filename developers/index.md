@@ -134,7 +134,7 @@ Fills gap between senior debt and sponsor equity. 12-18% typical return target.
 
 Senior Construction Debt
 
-60-80% LTC
+60-75% LTC
 
 First mortgage. Debt fund, regional bank, or life company. Full recourse during construction.
 
@@ -190,7 +190,7 @@ Lenders across the country apply a consistent qualification framework for constr
 
 The 2026 construction lending landscape reflects the market disruption that followed the regional banking stress of 2023. Regional banks tightened underwriting standards and reduced leverage tolerance but remain active and competitive for experienced sponsors with strong balance sheets. Debt funds stepped into the gap and now represent a significant share of higher-leverage and non-recourse construction capital across the country.
 
-Bank construction loans typically price at SOFR plus 250 to 400 basis points, carry 60 to 70 percent loan-to-cost, require full recourse, and fund over 12 to 24-month construction windows. Debt fund construction loans price at SOFR plus 350 to 550 basis points, offer 70 to 80 percent loan-to-cost, frequently accommodate non-recourse structures, and provide 18 to 36-month terms that give developers more runway on complex or phased projects. Nearly all construction loans include a funded interest reserve built into the loan structure, covering 12 to 18 months of interest payments so that developers are not forced to service debt from operating cash flow during the build period.
+Bank construction loans typically price at SOFR plus 250 to 400 basis points, carry 60 to 70 percent loan-to-cost, require full recourse, and fund over 12 to 24-month construction windows. Debt fund construction loans price at SOFR plus 350 to 550 basis points, offer up to 75 percent loan-to-cost, frequently accommodate non-recourse structures, and provide 18 to 36-month terms that give developers more runway on complex or phased projects. Nearly all construction loans include a funded interest reserve built into the loan structure, covering 12 to 18 months of interest payments so that developers are not forced to service debt from operating cash flow during the build period.
 
 Two product categories are seeing particularly strong lender appetite nationwide right now. Multifamily development including build-to-rent single-family communities and mid-rise apartment projects in undersupplied markets continues to attract both bank and debt fund capital. Infill industrial development including speculative warehouse and cold-storage facilities is generating aggressive term sheets from debt funds that view industrial fundamentals as durable across most major logistics markets.
 
