@@ -139,7 +139,7 @@ Every capital source underwrites the same three numbers differently. This table 
 | Life insurance companies | Up to 65% LTV | 1.35x or better effective | 10 to 25 years, 15 to 30 year amortization | Non-recourse standard | 6.10% to 6.70% |
 | CMBS conduits | Up to 75% LTV | 1.25x to 1.35x, 9% to 10% debt yield | 5, 7 or 10 years, 25 to 30 year amortization | Non-recourse standard | 6.35% to 7.35% |
 | Banks and credit unions | 65% to 75% LTV | 1.20x to 1.30x | 3 to 10 years, 20 to 25 year amortization | Recourse often required | 6.85% to 8.10% |
-| Debt funds and mortgage REITs (bridge) | Up to 75% LTV or 80% of cost | In place coverage may be below 1.0x | 12 to 36 months, interest-only | Non-recourse available on institutional deals | 7.75% to 11.75% |
+| Debt funds and mortgage REITs (bridge) | Up to 75% LTV or 75% of cost | In place coverage may be below 1.0x | 12 to 36 months, interest-only | Non-recourse available on institutional deals | 7.75% to 11.75% |
 
 Typical market norms, not a quote. Each lender sets its own grid by property, market and sponsor. Live ranges are on the [commercial mortgage rates](https://clscre.com/financing/commercial-mortgage-rates.html) page, and side by side guides are in our [loan comparisons](https://clscre.com/comparisons/index.html).
 

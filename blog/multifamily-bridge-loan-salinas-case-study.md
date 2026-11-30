@@ -107,7 +107,7 @@ FAQ
 
 ## Frequently Asked Questions
 
-Renovation bridge loans commonly fund 70 to 80 percent of total project cost, including both the purchase price and the renovation budget. In this Salinas closing, the lender funded approximately 75 percent of total cost, subject to a cap of 65 percent of the property's projected after-renovation value.
+Renovation bridge loans commonly fund up to 75 percent of total project cost, including both the purchase price and the renovation budget. In this Salinas closing, the lender funded approximately 75 percent of total cost, subject to a cap of 65 percent of the property's projected after-renovation value.
 
 Bridge loans from private debt funds are typically floating rate, priced at a spread over SOFR. Spreads generally run from roughly 3 to 6 points over the index depending on leverage, property condition, market, and sponsor experience. This deal priced at SOFR plus a spread in the mid 5s, for a starting rate near 9.85 percent, reflecting its high leverage and heavy renovation scope.
 

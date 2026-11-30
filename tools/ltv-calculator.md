@@ -36,7 +36,7 @@ CMBS70%-75%
 
 Agency (Fannie/Freddie)75%-80%
 
-Bridge / Debt Fund65%-80%
+Bridge / Debt Fund65%-75%
 
 SBA 50485%-90%
 
