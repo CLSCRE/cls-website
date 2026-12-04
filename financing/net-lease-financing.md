@@ -6,6 +6,8 @@ Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commer
 
 **Quick answer:** Net lease financing covers acquisition and refinance loans for single tenant NNN properties occupied by national credit tenants. Programs include bank STNL loans from $2 million to $8 million, CMBS conduit loans for larger properties, and life insurance company permanent financing for investment-grade tenants. Commercial Lending Solutions has active relationships with dedicated net lease lenders who understand corporate lease structures, sale-leaseback transactions, and credit tenant underwriting.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Discuss your transaction →](https://clscre.com/apply.html?program=net-lease-financing) Review capital sources
 
 ## At a Glance
@@ -106,6 +108,14 @@ Proposals are evaluated across rate, proceeds, recourse, reserves, prepayment, a
 
 We coordinate lender diligence, third-party reports, and issue resolution until the loan funds.
 
+Closed deal case studies
+
+## Real net lease closings, with the actual terms.
+
+[All case studies →](https://clscre.com/blog/case-studies.html)
+
+[Case Study: $18M Multi-State Net-Lease Portfolio CMBS Loan $18,000,000](https://clscre.com/blog/multi-state-net-lease-portfolio-cmbs-refinance-case-study.html) [Case Study: $4M Net-Lease Retail Acquisition Loan in Murrieta, CA $4,000,000 · Murrieta, California](https://clscre.com/blog/net-lease-retail-acquisition-cmbs-loan-murrieta-case-study.html) [Case Study: Permanent Takeout on a Net-Leased Industrial Acquisition in Tulare $3,000,000 · Tulare, California](https://clscre.com/blog/net-lease-industrial-bridge-to-permanent-takeout-tulare-case-study.html) [Case Study: $2M Bank-Branch Net Lease Financing in Martinez, CA $2,000,000 · Martinez, California (Contra Costa County)](https://clscre.com/blog/bank-branch-net-lease-acquisition-loan-martinez-case-study.html)
+
 National reach
 
 ## Market knowledge where the deal requires it.
@@ -144,4 +154,4 @@ Share the property and financing request. We will respond within 24 hours with a
 
 Source: https://clscre.com/financing/net-lease-financing.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

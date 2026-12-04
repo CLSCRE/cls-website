@@ -127,4 +127,4 @@ Contact Commercial Lending Solutions for a free, no-obligation quote from the ba
 
 Source: https://clscre.com/blog/gas-station-refinance-silicon-valley-case-study.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

@@ -92,6 +92,7 @@ Discuss your deal with an advisor. We respond within 24 hours.
 
 #### Related Financing
 
+- [CMBS Loans overview](https://clscre.com/financing/cmbs-loans.html)
 - [Industrial Property Financing](https://clscre.com/industrial/index.html)
 - [Permanent Loans](https://clscre.com/financing/permanent-loans.html)
 - [Bridge Loans](https://clscre.com/financing/bridge-loans.html)
@@ -129,4 +130,4 @@ Contact Commercial Lending Solutions for a free, no-obligation quote across your
 
 Source: https://clscre.com/blog/industrial-portfolio-cmbs-refinance-vernon-perris-case-study.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

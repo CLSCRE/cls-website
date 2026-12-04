@@ -4,6 +4,8 @@
 
 **Quick answer:** Multifamily properties are the most actively financed asset class in commercial real estate. From small 5-unit apartment buildings to large 500+ unit communities, multifamily assets benefit from the broadest range of financing sources including agency lenders (Fannie Mae, Freddie Mac), banks, life insurance companies, CMBS conduits, and debt funds.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange these loans with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Discuss your transaction →](https://clscre.com/apply.html?property=multifamily) Review capital options
 
 ## At a Glance
@@ -153,4 +155,4 @@ Share the property and transaction. We will respond within 24 hours with an init
 
 Source: https://clscre.com/property/multifamily.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

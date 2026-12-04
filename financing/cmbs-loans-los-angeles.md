@@ -6,6 +6,8 @@ Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commer
 
 **Quick answer:** CMBS Loans in Los Angeles, CA range from $5M to $100MM+ at 5.50% to 7.50%, with terms of 5, 7, or 10 years. Best for stabilized multifamily, industrial, retail, office, hospitality, and self-storage. Commercial Lending Solutions sources CMBS financing for Los Angeles commercial properties from Conduit Lenders (Wall Street and Major Banks), Investment Banks, Specialty CMBS Platforms, and 1,000+ other capital sources nationwide.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [CMBS Loans national overview](https://clscre.com/financing/cmbs-loans.html)
 
 Los Angeles anchors its commercial real estate market on three structural pillars that rarely converge in a single metro: a globally dominant entertainment and media complex centered on the studios in Burbank, Culver City, and Hollywood; the largest containerized cargo port complex in the Western Hemisphere at the Port of Los Angeles and Port of Long Beach; and a technology and venture capital corridor stretching from Santa Monica through West LA that locals call Silicon Beach. Disney, Warner Bros., NBCUniversal, Netflix, and Amazon Studios collectively occupy millions of square feet of production, creative office, and post-production space across the San Fernando Valley and the Arts District, making entertainment-anchored office a distinct underwriting category here that has no real analog in other U.S. markets. Industrial demand is driven by port throughput and last-mile logistics, with the South Bay and Inland Empire Gateway submarkets absorbing nearly every developable acre at lease rates that have roughly doubled over the past decade. Multifamily fundamentals remain structurally undersupplied: California's combination of strict CEQA environmental review, neighborhood-level zoning litigation, and high construction costs has suppressed deliveries well below job and household formation numbers for years. The result is some of the highest asking rents in the country in Koreatown, Mid-Wilshire, and Silver Lake alongside cap rates that compress further than most debt fund or life company underwriters are comfortable with on a national basis. Medical office demand is amplified by Cedars-Sinai, UCLA Health, USC Keck Medicine, and Children's Hospital Los Angeles, each of which is actively expanding ambulatory care footprints in West LA and the Mid-Wilshire corridor. Retail in Beverly Hills and the Third Street Promenade in Santa Monica continues to attract luxury and flagship tenants that treat these corridors as brand advertising rather than pure revenue plays, which creates durable occupancy even when national retail fundamentals soften.
@@ -143,6 +145,12 @@ In the Los Angeles-Long Beach-Anaheim market, the most financeable property type
 
 ﻿
 
+## Real cmbs closings, with the actual terms
+
+[Case Study: $33M Non-Recourse CMBS Refinance for a Little Tokyo Retail Center in Los Angeles $33,000,000 · Little Tokyo district, Los Angeles, California](https://clscre.com/blog/little-tokyo-retail-cmbs-refinance-los-angeles-case-study.html) [Case Study: $28M Industrial Refinance in Vernon, California via CMBS Conduit $28,000,000 · Vernon, California (central Los Angeles industrial market)](https://clscre.com/blog/industrial-refinance-vernon-los-angeles-case-study.html)
+
+[All case studies →](https://clscre.com/blog/case-studies.html)
+
 ## Get CMBS Financing in Los Angeles
 
 Contact Commercial Lending Solutions for a free, no-obligation cmbs loan quote for your Los Angeles commercial property.
@@ -153,4 +161,4 @@ Contact Commercial Lending Solutions for a free, no-obligation cmbs loan quote f
 
 Source: https://clscre.com/financing/cmbs-loans-los-angeles.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

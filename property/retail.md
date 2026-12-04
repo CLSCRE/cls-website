@@ -4,6 +4,8 @@
 
 **Quick answer:** Retail property financing spans single-tenant net lease assets to large multi-tenant shopping centers. Creditworthy tenancy and long-term lease structures drive the most competitive terms, with strong net lease assets qualifying for life insurance company and CMBS financing. Community and neighborhood centers with grocery anchors remain attractive to bank and agency lenders.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange these loans with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Discuss your transaction →](https://clscre.com/apply.html?property=retail) Review capital options
 
 ## At a Glance
@@ -151,4 +153,4 @@ Share the property and transaction. We will respond within 24 hours with an init
 
 Source: https://clscre.com/property/retail.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

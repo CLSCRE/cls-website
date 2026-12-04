@@ -4,6 +4,8 @@
 
 **Quick answer:** Industrial properties have emerged as one of the most sought-after asset classes in commercial real estate, driven by e-commerce growth, supply chain reshoring, and data center demand. Financing is widely available from banks, life insurance companies, CMBS lenders, and debt funds for warehouses, distribution centers, manufacturing facilities, and flex/R&D space.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange these loans with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Discuss your transaction →](https://clscre.com/apply.html?property=industrial) Review capital options
 
 ## At a Glance
@@ -173,4 +175,4 @@ Share the property and transaction. We will respond within 24 hours with an init
 
 Source: https://clscre.com/property/industrial.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

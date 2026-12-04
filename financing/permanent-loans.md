@@ -6,6 +6,8 @@ Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commer
 
 **Quick answer:** Permanent loans provide long-term, fixed-rate financing for stabilized commercial real estate assets. These loans typically feature 5 to 25-year terms with competitive rates from banks, life insurance companies, CMBS conduits, and agency lenders. Ideal for cash-flowing properties with stable occupancy, permanent financing locks in predictable debt service and maximizes long-term returns.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Discuss your transaction →](https://clscre.com/apply.html?program=permanent) Review capital sources
 
 ## At a Glance
@@ -109,11 +111,13 @@ Proposals are evaluated across rate, proceeds, recourse, reserves, prepayment, a
 
 We coordinate lender diligence, third-party reports, and issue resolution until the loan funds.
 
-Selected closings
+Closed deal case studies
 
-## Permanent financing in practice.
+## Real permanent closings, with the actual terms.
 
-[View more transactions →](https://clscre.com/index.html#transactions)
+[All case studies →](https://clscre.com/blog/case-studies.html)
+
+[Case Study: $33M Non-Recourse CMBS Refinance for a Little Tokyo Retail Center in Los Angeles $33,000,000 · Little Tokyo district, Los Angeles, California](https://clscre.com/blog/little-tokyo-retail-cmbs-refinance-los-angeles-case-study.html) [Case Study: $28M Non-Recourse Industrial Portfolio Refinance Across Vernon and Perris $28,000,000](https://clscre.com/blog/industrial-portfolio-cmbs-refinance-vernon-perris-case-study.html) [Case Study: $28M Industrial Refinance in Vernon, California via CMBS Conduit $28,000,000 · Vernon, California (central Los Angeles industrial market)](https://clscre.com/blog/industrial-refinance-vernon-los-angeles-case-study.html) [Case Study: $18M Multi-State Net-Lease Portfolio CMBS Loan $18,000,000](https://clscre.com/blog/multi-state-net-lease-portfolio-cmbs-refinance-case-study.html)
 
 Compare your options
 
@@ -161,4 +165,4 @@ Share the property and financing request. We will respond within 24 hours with a
 
 Source: https://clscre.com/financing/permanent-loans.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

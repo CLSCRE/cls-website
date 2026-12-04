@@ -6,6 +6,8 @@ Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commer
 
 **Quick answer:** CMBS (commercial mortgage-backed securities) loans offer 6.35% to 7.35% fixed rates, up to 75% LTV, and 5, 7, or 10 year non-recourse terms for stabilized commercial real estate, pooled into securities sold to institutional investors. CMBS is the most liquid source of capital for secondary-market assets and properties with complex stories, offering leverage and proceeds that banks and life insurance companies often cannot match on a credit-metrics-driven underwrite.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Discuss your transaction →](https://clscre.com/apply.html?program=cmbs) Review capital sources
 
 ## At a Glance
@@ -106,6 +108,14 @@ Proposals are evaluated across rate, proceeds, recourse, reserves, prepayment, a
 
 We coordinate lender diligence, third-party reports, and issue resolution until the loan funds.
 
+Closed deal case studies
+
+## Real cmbs closings, with the actual terms.
+
+[All case studies →](https://clscre.com/blog/case-studies.html)
+
+[Case Study: $33M Non-Recourse CMBS Refinance for a Little Tokyo Retail Center in Los Angeles $33,000,000 · Little Tokyo district, Los Angeles, California](https://clscre.com/blog/little-tokyo-retail-cmbs-refinance-los-angeles-case-study.html) [Case Study: $28M Non-Recourse Industrial Portfolio Refinance Across Vernon and Perris $28,000,000](https://clscre.com/blog/industrial-portfolio-cmbs-refinance-vernon-perris-case-study.html) [Case Study: $28M Industrial Refinance in Vernon, California via CMBS Conduit $28,000,000 · Vernon, California (central Los Angeles industrial market)](https://clscre.com/blog/industrial-refinance-vernon-los-angeles-case-study.html) [Case Study: $18M Multi-State Net-Lease Portfolio CMBS Loan $18,000,000](https://clscre.com/blog/multi-state-net-lease-portfolio-cmbs-refinance-case-study.html)
+
 Compare your options
 
 ## Side by side: how to choose between structures.
@@ -152,4 +162,4 @@ Share the property and financing request. We will respond within 24 hours with a
 
 Source: https://clscre.com/financing/cmbs-loans.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

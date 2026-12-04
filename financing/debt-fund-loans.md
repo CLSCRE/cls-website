@@ -2,6 +2,8 @@
 
 > Debt fund loans from $10M: senior leverage up to 75%, up to 85% of cost combined with mezz or pref, and closings in 2-3 weeks. Bridge, mezzanine and preferred equity via 200+ private credit relationships.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 The private credit revolution in commercial real estate has fundamentally reshaped how transitional, value-add, and complex deals get financed. With over $200 billion in CRE assets under management, debt funds have moved from niche alternative to mainstream capital source, and for good reason. When banks pull back, when your deal does not fit the permanent lending box, when you need to close in two weeks instead of two months, debt funds fill the gap with speed, leverage, and structural flexibility that no other capital source can match. Commercial Lending Solutions maintains relationships with over 200 debt fund and private credit platforms, allowing us to match every transitional deal with the fund whose specific mandate aligns with its risk profile.
 
 [Apply for Debt Fund Financing →](https://clscre.com/apply.html)
@@ -259,4 +261,4 @@ Contact Commercial Lending Solutions for a free, no-obligation quote on $10M+ br
 
 Source: https://clscre.com/financing/debt-fund-loans.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

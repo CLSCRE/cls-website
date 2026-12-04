@@ -6,6 +6,8 @@ Updated November 2026
 
 **Quick answer:** A commercial bridge loan is short-term, interest-only financing that carries a property from where it is today to a permanent loan or a sale. Terms run 6 to 36 months, up to 75% LTV, at 7.75% to 11.75%, on loans from $2 million to $100 million and up. Commercial Lending Solutions is a Los Angeles commercial mortgage broker that runs each bridge request across 1,000+ lenders, with the focus on speed to close and a structure that fits the business plan.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Discuss your transaction →](https://clscre.com/apply.html?program=bridge) Review capital sources
 
 ## At a Glance
@@ -168,11 +170,13 @@ Proposals are evaluated across rate, proceeds, recourse, reserves, prepayment, a
 
 We coordinate lender diligence, third-party reports, and issue resolution until the loan funds.
 
-Selected closings
+Closed deal case studies
 
-## Bridge financing in practice.
+## Real bridge closings, with the actual terms.
 
-[View more transactions →](https://clscre.com/index.html#transactions)
+[All case studies →](https://clscre.com/blog/case-studies.html)
+
+[Case Study: $14M Entitled Land Bridge Loan with Cash-Out in Downtown Los Angeles $14,000,000 · Downtown Los Angeles, California](https://clscre.com/blog/entitled-land-bridge-loan-cash-out-downtown-los-angeles-case-study.html) [Case Study: $11M Cross-Collateralized Bridge Loan for a Two-Building R&D Portfolio in Sunnyvale $11,000,000 · Sunnyvale, California](https://clscre.com/blog/cross-collateralized-rd-portfolio-bridge-loan-sunnyvale-case-study.html) [Case Study: $7M Multifamily Acquisition Bridge Loan with a Pre-Funded Interest Reserve in Los Angeles $7,000,000 · Los Angeles, California](https://clscre.com/blog/multifamily-acquisition-bridge-loan-interest-reserve-los-angeles-case-study.html) [Case Study: $7M Hotel-to-Assisted-Living Conversion Bridge Loan in San Bernardino at 10.99% Interest-Only $7,000,000 · San Bernardino, California](https://clscre.com/blog/assisted-living-conversion-bridge-loan-san-bernardino-case-study.html)
 
 Compare your options
 
@@ -260,4 +264,4 @@ Share the property and financing request. We will respond within 24 hours with a
 
 Source: https://clscre.com/financing/bridge-loans.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

@@ -6,6 +6,8 @@ Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commer
 
 **Quick answer:** Hard money loans provide asset-based, short-term financing for commercial real estate acquisitions, repositionings, and distressed property purchases where speed and flexibility matter more than rate. Commercial Lending Solutions works with a vetted network of private hard money lenders who can close in as little as one to two weeks, with underwriting driven by property value rather than borrower financials.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Discuss your transaction →](https://clscre.com/apply.html?program=hard-money) Review capital sources
 
 ## At a Glance
@@ -152,4 +154,4 @@ Share the property and financing request. We will respond within 24 hours with a
 
 Source: https://clscre.com/financing/hard-money-loans.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

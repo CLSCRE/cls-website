@@ -4,7 +4,9 @@
 
 Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated November 2026
 
-**Quick answer:** Life company loans in Los Angeles, CA range from $5M to $100M+ at 6.10% to 6.70%, with terms of 10 to 25 years. Best for institutional multifamily, industrial, and credit net lease. Commercial Lending Solutions sources life company financing for Los Angeles commercial properties via correspondent desks and 1,000+ capital sources nationwide.
+**Quick answer:** Life company loans in Los Angeles, CA range from $5M to $100M+ at 6.25% to 6.85%, with terms of 10 to 25 years. Best for institutional multifamily, industrial, and credit net lease. Commercial Lending Solutions sources life company financing for Los Angeles commercial properties via correspondent desks and 1,000+ capital sources nationwide.
+
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
 
 [Life Company Loans national overview](https://clscre.com/financing/life-company-loans.html) · [Current rates](https://clscre.com/financing/life-company-loan-rates.html) · [How to qualify](https://clscre.com/financing/how-to-qualify-for-life-company-loans.html)
 
@@ -28,7 +30,7 @@ Term
 
 Rates
 
-6.10% to 6.70%
+6.25% to 6.85%
 
 Ltv
 
@@ -147,7 +149,7 @@ Life Company Loans in Los Angeles are sourced by Commercial Lending Solutions th
 
 The best commercial lenders in Los Angeles depend on your property type and loan needs. CLS CRE works with 1,000+ banks, life insurance companies, debt funds, CMBS conduits, and agency lenders to find the most competitive life company loans financing for your Los Angeles property. Contact us for a customized lender recommendation.
 
-Current life company loans rates in Los Angeles range from 6.10% to 6.70%, depending on the lender, property type, and borrower qualifications. Rates in the Los Angeles-Long Beach-Anaheim market are influenced by local market conditions, property quality, and competition among lenders.
+Current life company loans rates in Los Angeles range from 6.25% to 6.85%, depending on the lender, property type, and borrower qualifications. Rates in the Los Angeles-Long Beach-Anaheim market are influenced by local market conditions, property quality, and competition among lenders.
 
 Commercial loan closings in Los Angeles typically take 45-90 days for permanent financing and 10 to 21 days for bridge loans. Timelines depend on the lender type, property complexity, and local requirements such as environmental reviews and appraisal turnaround times.
 
@@ -156,6 +158,12 @@ Not necessarily. While local banks and credit unions in Los Angeles offer relati
 In the Los Angeles-Long Beach-Anaheim market, the most financeable property types currently include multifamily apartments, industrial warehouses, and well-tenanted retail, all driven by strong local demand and favorable lender appetite. Contact CLS CRE for a market-specific financing assessment.
 
 ﻿
+
+## Real life company closings, with the actual terms
+
+[Case Study: $16M Industrial Acquisition Loan with a Life Insurance Lender in Vista $16,000,000 · Vista, California](https://clscre.com/blog/industrial-acquisition-loan-life-insurance-lender-vista-case-study.html) [Case Study: $2M Low-Leverage Life Insurance Loan in Canoga Park, CA $2,000,000 · Canoga Park, California](https://clscre.com/blog/low-leverage-life-insurance-loan-canoga-park-case-study.html)
+
+[All case studies →](https://clscre.com/blog/case-studies.html)
 
 ## Get Life Company Financing in Los Angeles
 
@@ -167,4 +175,4 @@ Contact Commercial Lending Solutions for a free, no-obligation life company loan
 
 Source: https://clscre.com/financing/life-company-loans-los-angeles.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

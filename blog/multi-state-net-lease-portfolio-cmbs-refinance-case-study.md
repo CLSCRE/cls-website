@@ -83,6 +83,7 @@ Discuss your deal with an advisor. We respond within 24 hours.
 
 #### Related Financing
 
+- [CMBS Loans overview](https://clscre.com/financing/cmbs-loans.html)
 - [Permanent Loans](https://clscre.com/financing/permanent-loans.html)
 - [Industrial Financing](https://clscre.com/industrial/index.html)
 - [Owner-Occupied Commercial Loans](https://clscre.com/financing/owner-occupied-commercial.html)
@@ -117,4 +118,4 @@ Contact Commercial Lending Solutions for a free, no-obligation quote.
 
 Source: https://clscre.com/blog/multi-state-net-lease-portfolio-cmbs-refinance-case-study.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

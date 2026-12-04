@@ -1,10 +1,12 @@
 # Life Company Loans for Commercial Real Estate
 
-> Life company loans from $5M to $100M+: 6.10% to 6.70% fixed, 10 to 25 year terms, up to 65% LTV, non-recourse. Direct access to life company lenders nationwide.
+> Life company loans from $5M to $100M+: 6.25% to 6.85% fixed, 10 to 25 year terms, up to 65% LTV, non-recourse. Direct access to life company lenders nationwide.
+
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
 
 Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated November 2026
 
-Life company loans range from $5M to $100M+ at 6.10% to 6.70% fixed, typically 10 to 25 years, up to about 65% LTV, non-recourse. Desks quote spreads over Treasury: tight execution runs 120 to 180 bps, so apply the current bond yield to estimate your rate. Best for institutional multifamily, industrial, and credit net lease in primary markets. Commercial Lending Solutions accesses the full life company market through two channels: direct open-market desks (New York Life, Northwestern Mutual, MetLife, Manulife, PGIM) and correspondent programs. The named lender table below shows the desks and programs.
+Life company loans range from $5M to $100M+ at 6.25% to 6.85% fixed, typically 10 to 25 years, up to about 65% LTV, non-recourse. Desks quote spreads over Treasury: tight execution runs 120 to 180 bps, so apply the current bond yield to estimate your rate. Best for institutional multifamily, industrial, and credit net lease in primary markets. Commercial Lending Solutions accesses the full life company market through two channels: direct open-market desks (New York Life, Northwestern Mutual, MetLife, Manulife, PGIM) and correspondent programs. The named lender table below shows the desks and programs.
 
 ## Life company or CMBS, recourse or non-recourse
 
@@ -61,6 +63,14 @@ Four guides, each doing one job well. Written the way we underwrite: specific, d
 
 [01Rates Life company loan rates & spreads Current leverage-tier rate table, how desks quote spreads over Treasury, and the math to price any deal yourself. Open the rate table →](https://clscre.com/financing/life-company-loan-rates.html) [02Qualification How to qualify for a life company loan The box a desk needs you in, the documents to have ready, and a realistic timeline from term sheet to close. See the qualification box →](https://clscre.com/financing/how-to-qualify-for-life-company-loans.html) [03Process How we run a life company placement Sourcing, matching to current appetite, diligence coordination, and closing, with a weekly update while it is in flight. Walk the process →](https://clscre.com/financing/life-company-loan-process.html) [04Underwriting What gets a life company loan approved Sponsorship depth, DSCR, leverage, market tier, and prepay structure, ranked by what actually moves a credit committee. See the approval factors →](https://clscre.com/financing/life-company-loan-approval.html)
 
+Closed deal case studies
+
+## Real life company closings, with the actual terms.
+
+[All case studies →](https://clscre.com/blog/case-studies.html)
+
+[Case Study: $16M Industrial Acquisition Loan with a Life Insurance Lender in Vista $16,000,000 · Vista, California](https://clscre.com/blog/industrial-acquisition-loan-life-insurance-lender-vista-case-study.html) [Case Study: $2M Net-Lease Retail Strip Loan with a Life Insurance Lender in Calumet City $2,000,000 · Calumet City, Illinois](https://clscre.com/blog/net-lease-retail-strip-life-insurance-loan-calumet-city-case-study.html) [Case Study: $2M Low-Leverage Life Insurance Loan in Canoga Park, CA $2,000,000 · Canoga Park, California](https://clscre.com/blog/low-leverage-life-insurance-loan-canoga-park-case-study.html)
+
 Compare your options
 
 ## Side by side: how to choose between structures.
@@ -79,10 +89,10 @@ A life insurance company loan is a commercial mortgage funded directly from a li
 
 Life companies favor institutional-quality stabilized assets including Class A office, industrial, anchored retail, multifamily, and premium net lease. They generally prefer primary and strong secondary markets, low leverage, and strong sponsorship. Properties with complex stories are usually a better fit for CMBS or banks.
 
-Life insurance company rates typically range from 6.10% to 6.70% for stabilized assets, making them the tightest-priced option in the private commercial mortgage market. Rates are quoted as a spread over the matching-term treasury and are generally the lowest available for borrowers who fit the box.
+Life insurance company rates typically range from 6.25% to 6.85% for stabilized assets, making them the tightest-priced option in the private commercial mortgage market. Rates are quoted as a spread over the matching-term treasury and are generally the lowest available for borrowers who fit the box.
 
 Life companies typically cap leverage at 60% to 65% LTV, occasionally reaching 70% for exceptional deals. The low leverage is a deliberate tradeoff for the tight pricing, long term, and prepayment flexibility that life companies offer.
 
 Source: https://clscre.com/financing/life-company-loans.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

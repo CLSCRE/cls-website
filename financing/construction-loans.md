@@ -6,6 +6,8 @@ Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commer
 
 **Quick answer:** Commercial construction loans offer 6.50% to 10.00% rates from banks for experienced sponsors, 9.00% to 14.00% from debt funds and private lenders for speculative or complex projects, and up to 75% loan-to-cost with 12 to 36 month interest-only terms funded through progressive draws. Lender selection drives pricing more than any other loan type: the same project can price 300 basis points apart depending on whether it fits a bank credit box or requires private capital. Commercial Lending Solutions is a broker and correspondent that arranges these loans and is never the lender of record.
 
+Commercial Lending Solutions (CLS CRE) in Los Angeles is not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Discuss your transaction →](https://clscre.com/apply.html?program=construction) Review capital sources
 
 ## At a Glance
@@ -166,11 +168,13 @@ Proposals are evaluated across rate, proceeds, recourse, reserves, prepayment, a
 
 We coordinate lender diligence, third-party reports, and issue resolution until the loan funds.
 
-Selected closings
+Closed deal case studies
 
-## Construction financing in practice.
+## Real construction closings, with the actual terms.
 
-[View more transactions →](https://clscre.com/index.html#transactions)
+[All case studies →](https://clscre.com/blog/case-studies.html)
+
+[Case Study: $13M Purchase Plus Construction Loan with a Credit Union in Bel Air $13,000,000 · Bel Air, Los Angeles, California](https://clscre.com/blog/spec-home-construction-loan-credit-union-bel-air-case-study.html) [Case Study: $10M Payoff-Plus-Construction Line for a Santa Barbara Property $10,000,000 · Santa Barbara, California](https://clscre.com/blog/construction-loan-payoff-plus-draws-santa-barbara-case-study.html) [Case Study: $3M Build-to-Suit Mezzanine Loan Exiting Into a Sale-Leaseback in Fort Myers $3,000,000 · Fort Myers, Florida](https://clscre.com/blog/build-to-suit-mezzanine-loan-sale-leaseback-exit-fort-myers-case-study.html) [Case Study: $2M ADU Construction and Payoff Loan in Los Angeles at 12 Months on a 5-Unit Conversion $2,000,000 · West Los Angeles, California (90035 zip corridor)](https://clscre.com/blog/adu-construction-refinance-los-angeles-case-study.html)
 
 National reach
 
@@ -220,4 +224,4 @@ Share the property and financing request. We will respond within 24 hours with a
 
 Source: https://clscre.com/financing/construction-loans.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

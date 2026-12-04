@@ -2,11 +2,11 @@
 
 > Los Angeles commercial mortgage broker financing California and nationwide. $1B+ closed through 1,000+ lenders: bridge, construction, permanent and CMBS loans.
 
-Headquartered in Los Angeles, financing California and nationwide. Over $1 billion closed through 1,000+ banks, credit unions, debt funds, life insurance companies and private lenders.
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange bridge, construction, permanent, life company, CMBS, agency and mezzanine loans from $2 million to $100 million and up, with more than $1 billion closed through 1,000+ banks, credit unions, debt funds, life insurance companies and private lenders. We are never the lender of record and are not affiliated with cls.loans.
 
 Founded by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), California DRE #02244836 · Updated November 2026
 
-[Apply for Financing →](https://clscre.com/apply.html) [See Our California Closed Deals →](https://clscre.com/la-california-closed-deals.html)
+[Apply for Financing →](https://clscre.com/apply.html) [See Our California Closed Deals →](https://clscre.com/la-california-closed-deals.html) [All Loan Programs →](https://clscre.com/financing/)
 
 Commercial Lending Solutions (CLS CRE, clscre.com) is a commercial mortgage broker and correspondent in Los Angeles, California, founded by Trevor Damyan (California DRE #02244836). We arrange construction, bridge, permanent, life company, CMBS and agency loans from $2 million to $100 million and up through 1,000+ lenders. We are not a direct lender and never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina, or any other firm with a similar name.
 
@@ -133,7 +133,7 @@ Equity Required
 
 Get a Quote → [Full Amort Schedule →](https://clscre.com/tools/loan-calculator.html)
 
-Indicative ranges as of November 25, 2026. Actual terms vary by property, sponsor, and market. All programs available through Commercial Lending Solutions.
+Indicative ranges as of December 2, 2026. Actual terms vary by property, sponsor, and market. All programs available through Commercial Lending Solutions. CLS arranges loans from $2 million; minimums shown are typical lender requirements by program type.
 
 [Get a Program Quote →](mailto:loans@clscre.com?subject=Rate%20Inquiry)
 
@@ -155,7 +155,7 @@ Financing Programs
 
 We don't just place loans, we engineer capital stacks across every source in the market to get you the best terms possible.
 
-[Bank Loans Competitive for cash-flowing scenarios and construction for strong borrowers. Long a staple of the commercial mortgage market. Loan Amount$2MM-$75M+ Term5, 7, or 10 Years Rates6.85%-8.10% Non-RecourseAvailable Learn More →](https://clscre.com/financing/permanent-loans.html) [Credit Union Loans Alternative lending that works well for local commercial real estate projects with competitive terms. Loan Amount$2MM-$10M+ Term5, 7, or 10 Years Rates6.85%-8.10% Non-RecourseNo Learn More →](https://clscre.com/financing/permanent-loans.html) [Agency Multifamily Fannie Mae and Freddie Mac programs including Small Loans capped at $5M. Best long-term rates for multifamily assets. Loan Amount$2MM-$100M+ Term5-30 Years Rates6.10%-7.05% Non-RecourseYes Learn More →](https://clscre.com/financing/permanent-loans.html) [CMBS Loans Securitized lending for $3M+ stabilized office, industrial, retail, hospitality, and multifamily assets. Loan Amount$3M-$100M+ Term5, 7, or 10 Years Rates6.35%-7.35% Non-RecourseAvailable Learn More →](https://clscre.com/financing/permanent-loans.html) [Debt Fund Loans Private lending with quicker, more flexible execution than traditional sources. Bridge and transitional assets. Loan Amount$2MM-$100M+ Term1-3 Years Rates7.75%-11.75% Non-RecourseAvailable Learn More →](https://clscre.com/financing/bridge-loans.html) [Life Insurance Loans Tightest long-term fixed rates in private CRE. Institutional stabilized assets, up to ~65% LTV, non-recourse. Most brokers cannot correspond directly, we can. Loan Amount$5M-$100M+ Term10-25 Years Rates6.10%-6.70% Non-RecourseStandard Learn More →](https://clscre.com/financing/life-company-loans.html) [Private Equity Direct equity investment for development and value-add projects. Joint ventures and preferred equity structures. Check Size$5M-$100M+ StructureJV / Pref Equity StrategyValue-Add / Dev ReturnsMarket IRR Learn More →](https://clscre.com/financing/mezzanine.html)
+[Bank Loans Competitive for cash-flowing scenarios and construction for strong borrowers. Long a staple of the commercial mortgage market. Loan Amount$2MM-$75M+ Term5, 7, or 10 Years Rates7.07%-8.32% Non-RecourseAvailable Learn More →](https://clscre.com/financing/permanent-loans.html) [Credit Union Loans Alternative lending that works well for local commercial real estate projects with competitive terms. Loan Amount$2MM-$10M+ Term5, 7, or 10 Years Rates7.07%-8.32% Non-RecourseNo Learn More →](https://clscre.com/financing/permanent-loans.html) [Agency Multifamily Fannie Mae and Freddie Mac programs including Small Loans capped at $5M. Best long-term rates for multifamily assets. Loan Amount$2MM-$100M+ Term5-30 Years Rates6.32%-7.27% Non-RecourseYes Learn More →](https://clscre.com/financing/permanent-loans.html) [CMBS Loans Securitized lending for $3M+ stabilized office, industrial, retail, hospitality, and multifamily assets. Loan Amount$3M-$100M+ Term5, 7, or 10 Years Rates6.57%-7.57% Non-RecourseAvailable Learn More →](https://clscre.com/financing/permanent-loans.html) [Debt Fund Loans Private lending with quicker, more flexible execution than traditional sources. Bridge and transitional assets. Loan Amount$2MM-$100M+ Term1-3 Years Rates7.75%-11.75% Non-RecourseAvailable Learn More →](https://clscre.com/financing/bridge-loans.html) [Life Insurance Loans Tightest long-term fixed rates in private CRE. Institutional stabilized assets, up to ~65% LTV, non-recourse. Most brokers cannot correspond directly, we can. Loan Amount$5M-$100M+ Term10-25 Years Rates6.25%-6.85% Non-RecourseStandard Learn More →](https://clscre.com/financing/life-company-loans.html) [Private Equity Direct equity investment for development and value-add projects. Joint ventures and preferred equity structures. Check Size$5M-$100M+ StructureJV / Pref Equity StrategyValue-Add / Dev ReturnsMarket IRR Learn More →](https://clscre.com/financing/mezzanine.html)
 
 Track Record
 
@@ -381,4 +381,4 @@ Our step-by-step application walks you through everything we need to match you w
 
 Source: https://clscre.com/
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

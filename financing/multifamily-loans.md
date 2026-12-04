@@ -6,6 +6,8 @@ Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commer
 
 **Quick answer:** Multifamily loans finance the acquisition, refinance, and recapitalization of apartment properties from small 5 unit buildings to large institutional portfolios. Commercial Lending Solutions arranges multifamily financing from $2 million to over $100 million through agency lenders (Fannie Mae and Freddie Mac), life insurance companies, CMBS conduits, banks, and debt funds, matching leverage, rate, and recourse structure to each sponsor's hold strategy.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Discuss your transaction →](https://clscre.com/apply.html?program=multifamily) Review capital sources
 
 ## At a Glance
@@ -111,6 +113,14 @@ Proposals are evaluated across rate, proceeds, recourse, reserves, prepayment, a
 
 We coordinate lender diligence, third-party reports, and issue resolution until the loan funds.
 
+Closed deal case studies
+
+## Real multifamily closings, with the actual terms.
+
+[All case studies →](https://clscre.com/blog/case-studies.html)
+
+[Case Study: $17M Multifamily Cash-Out Refinance with a Layered Reserve Structure in New York $17,000,000 · New York, New York](https://clscre.com/blog/multifamily-cashout-refinance-reserve-structure-new-york-case-study.html) [Case Study: $13M Bank Loan on a 158-Unit Fort Worth Apartment Complex at SOFR + 2.25% $13,000,000 · Fort Worth, Texas](https://clscre.com/blog/multifamily-158-unit-fort-worth-bank-loan-case-study.html) [Case Study: $10M Multifamily Refinance with an Interest-Only Period in Alameda, CA $10,000,000 · Alameda, California](https://clscre.com/blog/multifamily-refinance-hybrid-rate-alameda-case-study.html) [Case Study: $9M Bridge Loan for a 68-Unit Value-Add Multifamily Acquisition in Salinas, CA $9,000,000 · Salinas, California (Monterey County)](https://clscre.com/blog/multifamily-bridge-loan-salinas-case-study.html)
+
 Compare your options
 
 ## Side by side: how to choose between structures.
@@ -157,4 +167,4 @@ Share the property and financing request. We will respond within 24 hours with a
 
 Source: https://clscre.com/financing/multifamily-loans.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

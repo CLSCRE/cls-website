@@ -6,6 +6,8 @@ Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commer
 
 **Quick answer:** Agency loans from Fannie Mae and Freddie Mac offer 6.16% to 7.11% fixed rates, up to 80% LTV, and 5 to 30 year non-recourse terms for stabilized multifamily properties, the most competitive execution available for conventional, affordable, and manufactured housing communities nationwide. These government-sponsored enterprise programs pair the deepest liquidity in commercial real estate with 30-year amortization schedules that keep debt service low over the life of the loan.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Discuss your transaction →](https://clscre.com/apply.html?program=agency) Review capital sources
 
 ## At a Glance
@@ -153,4 +155,4 @@ Share the property and financing request. We will respond within 24 hours with a
 
 Source: https://clscre.com/financing/agency-loans.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

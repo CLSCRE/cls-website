@@ -2,6 +2,8 @@
 
 > Middle market commercial lending for $10M+ sponsors: bridge, construction, agency and permanent loans via 1,000+ institutional lenders.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 Middle-market commercial real estate transactions occupy the most underserved segment of the capital markets. Too large for community banks whose single-borrower hold limits cap at $5M-$10M, too small for Wall Street desks that ignore anything below $75M, these $10M-$50M deals demand a broker with institutional relationships, multi-source execution capability, and the underwriting sophistication to match each deal with its optimal capital source. Commercial Lending Solutions bridges that gap with direct access to life insurance companies, CMBS conduits, national banks, agency platforms, and over 200 debt funds.
 
 [Apply for Middle-Market Financing →](https://clscre.com/apply.html)
@@ -383,4 +385,4 @@ Contact Commercial Lending Solutions for a free, no-obligation quote on $10M-$50
 
 Source: https://clscre.com/financing/middle-market-loans.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

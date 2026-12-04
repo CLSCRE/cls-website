@@ -6,6 +6,8 @@ Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commer
 
 **Quick answer:** Preferred equity provides subordinate capital behind senior debt in commercial real estate capital stacks, offering investors higher returns than senior debt while giving sponsors access to leverage beyond what first mortgage lenders provide. Commercial Lending Solutions sources preferred equity from institutional debt funds, private equity firms, and family offices for value-add acquisitions, developments, and recapitalizations. Minimum investment size is $10 million.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Discuss your transaction →](https://clscre.com/apply.html?program=preferred-equity) Review capital sources
 
 ## At a Glance
@@ -175,4 +177,4 @@ Share the property and financing request. We will respond within 24 hours with a
 
 Source: https://clscre.com/financing/preferred-equity.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

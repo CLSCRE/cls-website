@@ -2,6 +2,8 @@
 
 > LA-based commercial mortgage broker on Blackburn Avenue. Bridge, construction, agency, CMBS and permanent loans $2M-$100M+ from 1,000+ lenders. Quote in 24 hours.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commercial Mortgage Broker · Updated November 2026
 
 Commercial Lending Solutions (CLS CRE) is a commercial mortgage brokerage headquartered at 7951 Blackburn Avenue in Los Angeles, founded by Trevor Damyan (California DRE #02244836, formerly of CBRE and Marcus & Millichap Capital). It arranges permanent, construction, bridge, CMBS, agency and life insurance company loans from $2 million to $100 million-plus through more than 1,000 capital sources. The firm has 43 documented California closings totaling $330 million, 29 of them in Los Angeles County, each written up from the executed loan documents on its [California closed deals](https://clscre.com/la-california-closed-deals.html) page.
@@ -23,6 +25,8 @@ Commercial Lending Solutions is a Los Angeles commercial mortgage broker headqua
 | Loan types | Bridge, construction, agency, CMBS, life company, HUD/FHA, hard money, mezzanine, permanent |
 | Property types | Multifamily, industrial, office, retail, mixed-use, self-storage, hotel, medical, senior housing |
 | License | CA DRE #02244836 |
+
+Weighing a broker against going straight to your bank? Read [Commercial Mortgage Broker vs Bank: Which Gets You the Better Loan](https://clscre.com/comparisons/commercial-mortgage-broker-vs-bank.html).
 
 ## Loan Programs in Los Angeles
 
@@ -79,6 +83,12 @@ Commercial Lending Solutions (CLS CRE) has documented 29 closings in Los Angeles
 
 These are closed note rates for specific properties and sponsors, not a rate quote; current indicative ranges are in the lender table above. See all [43 documented California closings](https://clscre.com/la-california-closed-deals.html) for the full list, including bridge and construction loans.
 
+## Watch: Trevor Damyan on the Los Angeles Real Estate Market
+
+Trevor Damyan, founder of Commercial Lending Solutions (CLS CRE), sat down with Scott Nell of The Nell Team for a 27 minute conversation about real estate and lending in Los Angeles.
+
+“Real Estate Hell With Scott Nell and Trevor Damyan,” published September 2025 on [The Nell Team YouTube channel](https://www.youtube.com/@TheNellTeam). Shared with permission.
+
 ## Frequently Asked Questions
 
 Commercial Lending Solutions arranges bridge loans, construction loans, agency loans (Fannie Mae and Freddie Mac), CMBS, life company loans, HUD/FHA, hard money, mezzanine, net lease financing, and permanent long-term loans in Los Angeles. Loan sizes range from $2 million to $100 million-plus across all major commercial property types.
@@ -91,7 +101,7 @@ CLS CRE runs a competitive quote process across more than 1,000 capital sources,
 
 CLS CRE delivers initial term sheets in 24 to 72 hours of a complete loan request for most Los Angeles commercial mortgage transactions. Bridge loans often close in 10 to 21 days when the package is complete. Conventional and agency loans typically close in 45 to 90 days. Construction loans depend on the scope and lender but typically close in 60 to 120 days.
 
-As of November 2026, stabilized permanent commercial mortgage rates in Los Angeles range from approximately 5.85% to 8.10% depending on the loan type, property type, leverage, and lender. Agency loans (Fannie Mae, Freddie Mac) for multifamily are pricing at the tighter end. CMBS and life company loans are mid-range. Bridge loans price at 7.5% to 10%+ depending on leverage and complexity.
+As of December 2026, stabilized permanent commercial mortgage rates in Los Angeles range from approximately 6.07% to 8.32% depending on the loan type, property type, leverage, and lender. Agency loans (Fannie Mae, Freddie Mac) for multifamily are pricing at the tighter end. CMBS and life company loans are mid-range. Bridge loans price at 7.5% to 10%+ depending on leverage and complexity.
 
 Yes. Commercial Lending Solutions is headquartered at 7951 Blackburn Avenue, Los Angeles, CA 90048. Trevor Damyan (CA DRE #02244836) has arranged over $1 billion in commercial real estate financing with deep knowledge of the Los Angeles market across every major submarket: Downtown LA, Hollywood, West LA, Westside, South Bay, San Fernando Valley, Inland Empire gateway, and Long Beach.
 
@@ -146,6 +156,7 @@ Submarket guides to commercial real estate financing in each Los Angeles area.
 
 ## Los Angeles CRE Resources
 
+- [Commercial Mortgage Broker vs Bank, Pros and Cons](https://clscre.com/comparisons/commercial-mortgage-broker-vs-bank.html)
 - [Los Angeles CRE Market Report 2026](https://clscre.com/blog/cre-market-report-los-angeles-2026.html)
 - [Commercial Real Estate Financing in Los Angeles 2026](https://clscre.com/blog/commercial-real-estate-financing-los-angeles-2026.html)
 - [Ground-Up Multifamily Construction Loans in Los Angeles](https://clscre.com/blog/ground-up-multifamily-construction-los-angeles-2026.html)
@@ -167,4 +178,4 @@ Commercial Lending Solutions is a commercial mortgage brokerage headquartered in
 
 Source: https://clscre.com/financing/commercial-mortgage-broker-los-angeles.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

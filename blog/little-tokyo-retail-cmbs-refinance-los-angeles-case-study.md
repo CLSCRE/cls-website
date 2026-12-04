@@ -90,6 +90,7 @@ Discuss your deal with an advisor. We respond within 24 hours.
 
 #### Related Financing
 
+- [CMBS Loans overview](https://clscre.com/financing/cmbs-loans.html)
 - [Permanent Loans](https://clscre.com/financing/permanent-loans.html)
 - [Retail Property Financing](https://clscre.com/property/retail.html)
 - [Bridge Loans](https://clscre.com/financing/bridge-loans.html)
@@ -127,4 +128,4 @@ Contact Commercial Lending Solutions for a free, no-obligation quote and let the
 
 Source: https://clscre.com/blog/little-tokyo-retail-cmbs-refinance-los-angeles-case-study.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

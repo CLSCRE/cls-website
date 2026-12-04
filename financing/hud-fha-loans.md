@@ -6,6 +6,8 @@ Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commer
 
 **Quick answer:** HUD and FHA multifamily loans offer the longest terms and highest leverage available in commercial real estate. Programs like 223(f) for refinance and acquisition, 221(d)(4) for new construction and substantial rehab, 223(a)(7) for streamlined refinance, and 232 for seniors housing and healthcare deliver 35 to 40 year fully amortizing non-recourse debt at below-market rates.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Discuss your transaction →](https://clscre.com/apply.html?program=hud-fha) Review capital sources
 
 ## At a Glance
@@ -142,4 +144,4 @@ Share the property and financing request. We will respond within 24 hours with a
 
 Source: https://clscre.com/financing/hud-fha-loans.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

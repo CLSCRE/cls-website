@@ -2,6 +2,8 @@
 
 > Private capital and direct lending for commercial real estate from $5M+. Close in 7-21 days. Bridge, land, construction completion, rescue capital. 200+ institutional private lender relationships.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 Institutional private capital for experienced developers and investors who need speed, creativity, and flexibility that traditional banks cannot provide.
 
 $5M+
@@ -259,4 +261,4 @@ Recent Deals
 
 Source: https://clscre.com/financing/private-lending.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

@@ -6,6 +6,8 @@ Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commer
 
 **Quick answer:** Senior housing financing covers acquisition, construction, and refinancing of independent living communities, assisted living facilities, memory care communities, and continuing care retirement communities (CCRCs). This specialized segment requires lenders with healthcare regulatory expertise and operational underwriting capability. HUD 232, Fannie Mae, Freddie Mac, CMBS, and debt funds are primary capital sources. Minimum loan size is $2 million.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Discuss your transaction →](https://clscre.com/apply.html?program=senior-housing-financing) Review capital sources
 
 ## At a Glance
@@ -142,4 +144,4 @@ Share the property and financing request. We will respond within 24 hours with a
 
 Source: https://clscre.com/financing/senior-housing-financing.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

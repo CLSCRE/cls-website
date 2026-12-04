@@ -84,6 +84,7 @@ Discuss your deal with an advisor. We respond within 24 hours.
 
 #### Related Financing
 
+- [Mezzanine Financing overview](https://clscre.com/financing/mezzanine.html)
 - [Bridge Loans](https://clscre.com/financing/bridge-loans.html)
 - [Construction Financing](https://clscre.com/financing/industrial-bridge-loans.html)
 - [Retail Property Financing](https://clscre.com/property/retail.html)
@@ -119,4 +120,4 @@ Contact Commercial Lending Solutions for a free, no-obligation quote.
 
 Source: https://clscre.com/blog/build-to-suit-mezzanine-loan-sale-leaseback-exit-fort-myers-case-study.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.

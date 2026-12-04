@@ -6,6 +6,8 @@ Reviewed by [Trevor Damyan](https://clscre.com/about/trevor-damyan.html), Commer
 
 **Quick answer:** Bridge Loans in Los Angeles, CA range from $2M to $100M+ at 7.75% to 11.75%, with terms of 6 to 36 months. Best for value-add multifamily renovations. Commercial Lending Solutions sources Bridge financing for Los Angeles commercial properties from Debt Funds, Private Lenders, Banks, and 1,000+ other capital sources nationwide.
 
+Commercial Lending Solutions (CLS CRE) is a commercial mortgage broker and correspondent in Los Angeles. We arrange this loan with outside lenders and are never the lender of record. We are not affiliated with cls.loans in Charlotte, North Carolina.
+
 [Bridge Loans national overview](https://clscre.com/financing/bridge-loans.html)
 
 Los Angeles anchors its commercial real estate market on three structural pillars that rarely converge in a single metro: a globally dominant entertainment and media complex centered on the studios in Burbank, Culver City, and Hollywood; the largest containerized cargo port complex in the Western Hemisphere at the Port of Los Angeles and Port of Long Beach; and a technology and venture capital corridor stretching from Santa Monica through West LA that locals call Silicon Beach. Disney, Warner Bros., NBCUniversal, Netflix, and Amazon Studios collectively occupy millions of square feet of production, creative office, and post-production space across the San Fernando Valley and the Arts District, making entertainment-anchored office a distinct underwriting category here that has no real analog in other U.S. markets. Industrial demand is driven by port throughput and last-mile logistics, with the South Bay and Inland Empire Gateway submarkets absorbing nearly every developable acre at lease rates that have roughly doubled over the past decade. Multifamily fundamentals remain structurally undersupplied: California's combination of strict CEQA environmental review, neighborhood-level zoning litigation, and high construction costs has suppressed deliveries well below job and household formation numbers for years. The result is some of the highest asking rents in the country in Koreatown, Mid-Wilshire, and Silver Lake alongside cap rates that compress further than most debt fund or life company underwriters are comfortable with on a national basis. Medical office demand is amplified by Cedars-Sinai, UCLA Health, USC Keck Medicine, and Children's Hospital Los Angeles, each of which is actively expanding ambulatory care footprints in West LA and the Mid-Wilshire corridor. Retail in Beverly Hills and the Third Street Promenade in Santa Monica continues to attract luxury and flagship tenants that treat these corridors as brand advertising rather than pure revenue plays, which creates durable occupancy even when national retail fundamentals soften.
@@ -165,6 +167,12 @@ In the Los Angeles-Long Beach-Anaheim market, the most financeable property type
 
 ﻿
 
+## Real bridge closings, with the actual terms
+
+[Case Study: $14M Entitled Land Bridge Loan with Cash-Out in Downtown Los Angeles $14,000,000 · Downtown Los Angeles, California](https://clscre.com/blog/entitled-land-bridge-loan-cash-out-downtown-los-angeles-case-study.html) [Case Study: $7M Multifamily Acquisition Bridge Loan with a Pre-Funded Interest Reserve in Los Angeles $7,000,000 · Los Angeles, California](https://clscre.com/blog/multifamily-acquisition-bridge-loan-interest-reserve-los-angeles-case-study.html) [Case Study: $3M Syndicated Bridge Loan for Two Los Angeles Properties $3,000,000 · Los Angeles, California](https://clscre.com/blog/syndicated-bridge-loan-mixed-use-los-angeles-case-study.html) [Case Study: $3M Probate Estate Bridge Refinance in Los Angeles at 8.90% $3,000,000 · Just west of downtown Los Angeles, California](https://clscre.com/blog/probate-estate-bridge-refinance-los-angeles-case-study.html)
+
+[All case studies →](https://clscre.com/blog/case-studies.html)
+
 ## Get Bridge Financing in Los Angeles
 
 Contact Commercial Lending Solutions for a free, no-obligation bridge loan quote for your Los Angeles commercial property.
@@ -175,4 +183,4 @@ Contact Commercial Lending Solutions for a free, no-obligation bridge loan quote
 
 Source: https://clscre.com/financing/bridge-loans-los-angeles.html
 
-Markdown copy of the HTML page above, generated 2026-11-29. The live page is authoritative for current rates and figures.
+Markdown copy of the HTML page above, generated 2026-12-04. The live page is authoritative for current rates and figures.
