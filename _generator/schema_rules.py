@@ -69,7 +69,7 @@ def _upgrade(node):
 def apply_to_html(html_text, rel_path):
     rel = rel_path.replace("\\", "/")
     if rel not in ARTICLE_PATHS:
-        return html_text
+        return fix_defects(html_text)
 
     def fix(m):
         body = m.group(2)
@@ -80,6 +80,103 @@ def apply_to_html(html_text, rel_path):
         except ValueError:
             return m.group(0)
         if not _upgrade(data):
+            return m.group(0)
+        return m.group(1) + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + m.group(3)
+
+    return fix_defects(_BLOCK.sub(fix, html_text))
+
+
+ORG_NODE = {"@type": "Organization", "@id": "https://clscre.com/#organization",
+            "name": "Commercial Lending Solutions", "url": "https://clscre.com"}
+FALLBACK_IMAGE = "https://clscre.com/images/cls-logo-skyline.png"
+_OG_IMAGE = re.compile(r'<meta\s+property="og:image"\s+content="([^"]+)"', re.I)
+
+
+def _types(node):
+    t = node.get("@type")
+    return t if isinstance(t, list) else [t]
+
+
+def _fix_nodes(node, image, defects):
+    """Fill the fields Ahrefs and Google flag as missing, only from data the page
+    already carries (2026-12-04 site health audit: 157 pages with rich results
+    errors). Mutates in place and records what it fixed in defects."""
+    if isinstance(node, dict):
+        types = _types(node)
+        if "Article" in types:
+            if not node.get("headline"):
+                head = str(node.get("name") or "")
+                for suffix in (" | Commercial Lending Solutions", " | CLS CRE"):
+                    if head.endswith(suffix):
+                        head = head[: -len(suffix)]
+                if head:
+                    node["headline"] = head[:110]
+                    defects.append("headline")
+            if not node.get("image"):
+                node["image"] = image
+                defects.append("image")
+            if not node.get("datePublished") and node.get("dateModified"):
+                node["datePublished"] = node["dateModified"]
+                defects.append("datePublished")
+            if not node.get("author"):
+                node["author"] = dict(ORG_NODE)
+                defects.append("author")
+        if "Service" in types and not node.get("name"):
+            kind = node.get("serviceType")
+            area = node.get("areaServed")
+            place = area.get("name") if isinstance(area, dict) else None
+            if kind:
+                node["name"] = "%s in %s" % (kind, place) if place else str(kind)
+                defects.append("service_name")
+        for v in node.values():
+            _fix_nodes(v, image, defects)
+    elif isinstance(node, list):
+        for v in node:
+            _fix_nodes(v, image, defects)
+
+
+def _empty_faq(node):
+    return (isinstance(node, dict) and "FAQPage" in _types(node)
+            and not node.get("mainEntity"))
+
+
+def _drop_empty_faq(node):
+    """Remove FAQPage nodes with an empty mainEntity from lists. Returns the count."""
+    n = 0
+    if isinstance(node, dict):
+        for k in list(node):
+            v = node[k]
+            if isinstance(v, list):
+                kept = [x for x in v if not _empty_faq(x)]
+                n += len(v) - len(kept)
+                node[k] = kept
+            if isinstance(node[k], (dict, list)):
+                n += _drop_empty_faq(node[k])
+    elif isinstance(node, list):
+        for v in node:
+            n += _drop_empty_faq(v)
+    return n
+
+
+def fix_defects(html_text):
+    """Repair Article, Service and FAQPage JSON-LD gaps on any page. Idempotent."""
+    m_img = _OG_IMAGE.search(html_text)
+    image = m_img.group(1) if m_img else FALLBACK_IMAGE
+
+    def fix(m):
+        body = m.group(2)
+        if not any(t in body for t in ('"Article"', '"Service"', '"FAQPage"')):
+            return m.group(0)
+        try:
+            data = json.loads(body)
+        except ValueError:
+            return m.group(0)
+        if _empty_faq(data):
+            return ""
+        defects = []
+        _fix_nodes(data, image, defects)
+        dropped = _drop_empty_faq(data)
+        if not defects and not dropped:
             return m.group(0)
         return m.group(1) + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + m.group(3)
 
