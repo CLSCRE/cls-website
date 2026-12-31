@@ -146,7 +146,7 @@ Here is what your out-of-pocket investment looks like on a $4 million commercial
 - **Bridge Loan (value-add):** $1 million down + approximately $100,000 closing costs = **$1.1 million total cash needed**
 - **DSCR Loan (investment):** $1 million down + approximately $72,000 closing costs = **$1,072,000 total cash needed**
 
-The difference between the lowest and highest down payment scenario is $820,000, more than enough to fund a significant renovation, cover operating reserves, or make a down payment on a second property.
+The difference in total cash needed between the lowest and highest scenario is $820,000, more than enough to fund a significant renovation, cover operating reserves, or make a down payment on a second property.
 
 ## How to Reduce Your Down Payment
 
