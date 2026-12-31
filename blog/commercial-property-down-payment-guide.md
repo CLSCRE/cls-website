@@ -64,7 +64,7 @@ On a **$4 million property**, conventional bank financing typically requires **$
 
 Bridge loans for transitional or value-add properties generally require 25-35% equity of the purchase price, because senior bridge lenders cap leverage at 75% of value or 75% of total project cost (purchase price plus renovation budget). The renovation budget can sit inside the loan, so the lender funds improvements as the work is completed instead of you paying for them up front.
 
-On a **$4 million acquisition** with a $800,000 renovation budget, a bridge lender at 75% of total project cost would provide up to $3.6 million: for example, a $2.8 million first mortgage plus $800,000 in renovation draws. Your equity: **$1.2 million**, or 25% of total project cost, with the full renovation funded by the lender.
+On a **$4 million acquisition** with an $800,000 renovation budget, a bridge lender at 75% of total project cost would provide up to $3.6 million: for example, a $2.8 million first mortgage plus $800,000 in renovation draws. Your equity: **$1.2 million**, or 25% of total project cost, with the full renovation funded by the lender.
 
 ## CMBS Loans: 25-35% Down
 
@@ -124,7 +124,7 @@ Run the numbers on a **$4 million multifamily property at a 6% cap rate** ($240,
 - Effective LTV: **66-67%**, even though the program allows 80%
 - Required down payment: roughly **$1,340,000**, not the $800,000 the LTV cap implies
 
-Flip the test around and the problem is obvious. An $3.2 million loan (80% LTV) at the same rate and amortization requires about $230,000 in annual debt service, which produces a DSCR of roughly 1.04x on $240,000 of NOI. No agency or bank lender will close that loan.
+Flip the test around and the problem is obvious. A $3.2 million loan (80% LTV) at the same rate and amortization requires about $230,000 in annual debt service, which produces a DSCR of roughly 1.04x on $240,000 of NOI. No agency or bank lender will close that loan.
 
 Several levers move the DSCR-sized loan in your favor:
 
