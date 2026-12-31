@@ -4,13 +4,11 @@
 
 [Trevor Damyan](https://clscre.com/about/trevor-damyan.html) Founder & Principal Broker
 
-CA DRE #02244836
+CA DRE Broker #02048842
 
 Former CBRE and Marcus & Millichap Capital Corporation. $1B+ in closed commercial real estate financing across bridge, construction, permanent, and structured debt.
 
 March 10, 2026
-
-**Quick answer:** Learn how much down payment you need for a commercial property, with a complete down payment and max LTV table across 10 loan programs, from SBA 504 at 10% down to agency multifamily at 80% LTV, plus the DSCR math that sets your real equity check.
 
 **Quick answer:** According to Commercial Lending Solutions (CLS CRE), a nationwide commercial mortgage brokerage with over $1 billion in closed financings, most commercial property loans require **20% to 30% down**. Typical minimums by loan type: SBA 504/7(a) owner-occupied from **10%**, agency multifamily (Fannie Mae and Freddie Mac) from **20%**, conventional bank loans **25% to 30%**, bridge and construction **25% to 35%**. Stronger sponsorship, in-place cash flow, and recourse can each lower the requirement.
 
@@ -41,7 +39,7 @@ These ranges are where most deals land, but the maximum leverage column is a cei
 
 The SBA 504 program offers the lowest down payment available in commercial real estate. The standard requirement is just 10% of the total project cost, which includes the purchase price plus eligible closing costs and improvements. Startups (businesses operating less than two years) and special-purpose properties (single-use buildings like car washes, gas stations, or hotels) require 15% down.
 
-On a **$1 million property**, an SBA 504 loan requires just **$100,000 down** for an established business, compared to $250,000 or more with conventional financing. That $150,000 difference stays in your business as working capital.
+On a **$4 million property**, an SBA 504 loan requires just **$400,000 down** for an established business, compared to $1 million or more with conventional financing. That $600,000 difference stays in your business as working capital.
 
 The catch: you must occupy at least 51% of the building (60% for new construction). This program is exclusively for owner-occupants, not investors. But for business owners buying their own space, there is simply no better option. Learn more about the SBA 504 program and its requirements.
 
@@ -49,7 +47,7 @@ The catch: you must occupy at least 51% of the building (60% for new constructio
 
 The SBA 7(a) program is more flexible than the 504 but typically requires 10-20% down for commercial real estate purchases. The exact amount depends on the lender, the business financials, and the property type. SBA 7(a) loans can also finance mixed-use properties where the owner occupies 51% or more.
 
-On a **$1 million property**, expect to put down **$100,000 to $200,000** through an SBA 7(a) loan.
+On a **$4 million property**, expect to put down **$400,000 to $800,000** through an SBA 7(a) loan.
 
 ## Conventional Bank Loans: 20-30% Down
 
@@ -60,25 +58,25 @@ Traditional bank financing for commercial real estate typically requires 20-30% 
 - **Cash flow:** Properties with strong debt service coverage ratios (1.30x+) may qualify for higher leverage.
 - **Market:** Properties in primary markets with strong fundamentals may receive more favorable leverage than secondary or tertiary markets.
 
-On a **$1 million property**, conventional bank financing typically requires **$200,000 to $300,000 down**.
+On a **$4 million property**, conventional bank financing typically requires **$800,000 to $1.2 million down**.
 
 ## Bridge Loans: 25-35% Down
 
 Bridge loans for transitional or value-add properties generally require 25-35% equity of the purchase price, because senior bridge lenders cap leverage at 75% of value or 75% of total project cost (purchase price plus renovation budget). The renovation budget can sit inside the loan, so the lender funds improvements as the work is completed instead of you paying for them up front.
 
-On a **$1 million acquisition** with a $200,000 renovation budget, a bridge lender at 75% of total project cost would provide up to $900,000: for example, a $700,000 first mortgage plus $200,000 in renovation draws. Your equity: **$300,000**, or 25% of total project cost, with the full renovation funded by the lender.
+On a **$4 million acquisition** with a $800,000 renovation budget, a bridge lender at 75% of total project cost would provide up to $3.6 million: for example, a $2.8 million first mortgage plus $800,000 in renovation draws. Your equity: **$1.2 million**, or 25% of total project cost, with the full renovation funded by the lender.
 
 ## CMBS Loans: 25-35% Down
 
 Commercial mortgage-backed securities (CMBS) loans typically require 25-35% equity, with maximum LTVs of 65-75% depending on the property type and market conditions. CMBS lenders are more conservative on leverage but offer non-recourse lending with longer fixed-rate terms.
 
-On a **$1 million property**, CMBS financing typically requires **$250,000 to $350,000 down**.
+On a **$4 million property**, CMBS financing typically requires **$1 million to $1.4 million down**.
 
 ## DSCR Loans: 20-25% Down
 
-DSCR (Debt Service Coverage Ratio) loans qualify borrowers based on the property's income rather than personal income documentation. These loans typically require 20-25% down, with the exact amount depending on the property's DSCR and the borrower's credit score. Properties with DSCR above 1.25x and borrowers with 740+ credit often qualify at the lower end of the range. See our to estimate your property's coverage ratio.
+DSCR (Debt Service Coverage Ratio) loans qualify borrowers based on the property's income rather than personal income documentation. These loans typically require 20-25% down, with the exact amount depending on the property's DSCR and the borrower's credit score. Properties with DSCR above 1.25x and borrowers with 740+ credit often qualify at the lower end of the range. For apartment deals, our [multifamily loan sizing calculator](https://clscre.com/tools/multifamily-loan-sizing-calculator.html) estimates your coverage ratio.
 
-On a **$1 million income property**, a DSCR loan typically requires **$200,000 to $250,000 down**.
+On a **$4 million income property**, a DSCR loan typically requires **$800,000 to $1 million down**.
 
 ## Owner-Occupied vs. Investment Property: How It Affects Your Down Payment
 
@@ -119,14 +117,14 @@ The direct answer to the question buyers actually search: yes, 20-30% down is th
 
 At 2026 interest rates, the debt service coverage ratio, not the LTV cap, is the binding constraint on most income-property loans. Lenders size these loans with a simple sequence: take the property's net operating income, divide by the required DSCR (typically 1.20-1.30x) to get the maximum annual debt service, then convert that payment into a maximum loan amount at today's rate and amortization. The DSCR-sized loan is compared against the LTV cap, and the lower of the two governs.
 
-Run the numbers on a **$1 million multifamily property at a 6% cap rate** ($60,000 NOI):
+Run the numbers on a **$4 million multifamily property at a 6% cap rate** ($240,000 NOI):
 
-- Maximum annual debt service at a 1.25x DSCR: $60,000 divided by 1.25 = **$48,000 per year** ($4,000 per month)
-- Maximum loan at a 6% rate on a 30 year amortization (roughly $6.00 per month per $1,000 borrowed): approximately **$665,000**
+- Maximum annual debt service at a 1.25x DSCR: $240,000 divided by 1.25 = **$192,000 per year** ($16,000 per month)
+- Maximum loan at a 6% rate on a 30 year amortization (roughly $6.00 per month per $1,000 borrowed): approximately **$2,660,000**
 - Effective LTV: **66-67%**, even though the program allows 80%
-- Required down payment: roughly **$335,000**, not the $200,000 the LTV cap implies
+- Required down payment: roughly **$1,340,000**, not the $800,000 the LTV cap implies
 
-Flip the test around and the problem is obvious. An $800,000 loan (80% LTV) at the same rate and amortization requires about $57,500 in annual debt service, which produces a DSCR of roughly 1.04x on $60,000 of NOI. No agency or bank lender will close that loan.
+Flip the test around and the problem is obvious. An $3.2 million loan (80% LTV) at the same rate and amortization requires about $230,000 in annual debt service, which produces a DSCR of roughly 1.04x on $240,000 of NOI. No agency or bank lender will close that loan.
 
 Several levers move the DSCR-sized loan in your favor:
 
@@ -135,20 +133,20 @@ Several levers move the DSCR-sized loan in your favor:
 - **Lower required DSCR:** affordable housing transactions can qualify at 1.20x with the agencies
 - **NOI improvement:** every $1,000 of documented NOI supports roughly $11,000 of additional loan proceeds at current rates, which is why cleaning up expenses and pushing rents to market before you apply directly reduces your down payment
 
-The takeaway: size your equity budget from the property's NOI first and treat published maximum LTVs as a ceiling, not a promise. When we quote multifamily deals at CLS CRE, the DSCR sizing runs before anything else, because that is the number that actually determines your check at closing. Our lets you run this test on your own deal in under a minute.
+The takeaway: size your equity budget from the property's NOI first and treat published maximum LTVs as a ceiling, not a promise. When we quote multifamily deals at CLS CRE, the DSCR sizing runs before anything else, because that is the number that actually determines your check at closing. Our [multifamily loan sizing calculator](https://clscre.com/tools/multifamily-loan-sizing-calculator.html) lets you run this test on your own apartment deal.
 
-## Real Dollar Examples: $1 Million Commercial Property
+## Real Dollar Examples: $4 Million Commercial Property
 
-Here is what your out-of-pocket investment looks like on a $1 million commercial property across different financing scenarios:
+Here is what your out-of-pocket investment looks like on a $4 million commercial property across different financing scenarios:
 
-- **SBA 504 (owner-occupied):** $100,000 down payment + approximately $15,000 in closing costs = **$115,000 total cash needed**
-- **Conventional Bank (owner-occupied):** $250,000 down + approximately $20,000 closing costs = **$270,000 total cash needed**
-- **Conventional Bank (investment):** $300,000 down + approximately $20,000 closing costs = **$320,000 total cash needed**
-- **Agency Multifamily (Fannie Mae/Freddie Mac):** $200,000 down at the full 80% LTV + approximately $20,000 closing costs = **$220,000 total cash needed**, though DSCR sizing at 2026 rates frequently pushes the real figure to $300,000-$340,000 on low cap rate deals
-- **Bridge Loan (value-add):** $250,000 down + approximately $25,000 closing costs = **$275,000 total cash needed**
-- **DSCR Loan (investment):** $250,000 down + approximately $18,000 closing costs = **$268,000 total cash needed**
+- **SBA 504 (owner-occupied):** $400,000 down payment + approximately $60,000 in closing costs = **$460,000 total cash needed**
+- **Conventional Bank (owner-occupied):** $1 million down + approximately $80,000 closing costs = **$1,080,000 total cash needed**
+- **Conventional Bank (investment):** $1.2 million down + approximately $80,000 closing costs = **$1,280,000 total cash needed**
+- **Agency Multifamily (Fannie Mae/Freddie Mac):** $800,000 down at the full 80% LTV + approximately $80,000 closing costs = **$880,000 total cash needed**, though DSCR sizing at 2026 rates frequently pushes the real figure to $1,200,000-$1,360,000 on low cap rate deals
+- **Bridge Loan (value-add):** $1 million down + approximately $100,000 closing costs = **$1.1 million total cash needed**
+- **DSCR Loan (investment):** $1 million down + approximately $72,000 closing costs = **$1,072,000 total cash needed**
 
-The difference between the lowest and highest down payment scenario is $205,000, more than enough to fund a significant renovation, cover operating reserves, or make a down payment on a second property.
+The difference between the lowest and highest down payment scenario is $820,000, more than enough to fund a significant renovation, cover operating reserves, or make a down payment on a second property.
 
 ## How to Reduce Your Down Payment
 
@@ -173,7 +171,7 @@ Your down payment is not the only cash you will need at closing. Budget for thes
 - **Working capital:** If the property needs immediate repairs, tenant improvements, or leasing costs, budget accordingly
 - **Rate lock deposits:** Some lenders require a deposit (typically 0.5-1% of loan amount) to lock your interest rate
 
-A good rule of thumb: budget 130-140% of your down payment as total cash needed for the transaction. On a deal requiring $250,000 down, plan for $325,000-$350,000 in total capital.
+A good rule of thumb: budget 130-140% of your down payment as total cash needed for the transaction. On a deal requiring $1 million down, plan for $1.3 million-$1.4 million in total capital.
 
 ## Get a Custom Down Payment Estimate
 
@@ -241,7 +239,7 @@ Yes for conventional bank financing, which caps at 70-80% LTV. Agency programs t
 
 The agency programs allow up to 80% LTV, so the nominal minimum is 20% down on a stabilized property (roughly 90% occupancy for 90 days) with a 1.25x minimum DSCR. In practice the coverage test sizes the loan on most deals at current rates, and actual down payments commonly land between 25% and 35% depending on the market's cap rate.
 
-Because lenders size income-property loans twice, once against the LTV cap and once against the DSCR floor, and the smaller loan wins. At current rates, a $1 million property at a 6% cap rate supports only about $665,000 of debt at a 1.25x DSCR, roughly 66% LTV, even when the program allows 80%.
+Because lenders size income-property loans twice, once against the LTV cap and once against the DSCR floor, and the smaller loan wins. At current rates, a $4 million property at a 6% cap rate supports only about $2,660,000 of debt at a 1.25x DSCR, roughly 66% LTV, even when the program allows 80%.
 
 Yes, in most cases. Multifamily properties typically require 20-25% down due to strong lender appetite and agency financing options. Office buildings require 25-35% down in 2026 because lenders view office as higher risk given ongoing sector challenges.
 
